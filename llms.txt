@@ -42,6 +42,8 @@ Key facts:
 - [FAQ](https://nexaitrace.com/faq)
 - [Compare](https://nexaitrace.com/compare): NexAITrace vs Langfuse, LangSmith and Arize Phoenix
 - [Examples](https://github.com/nexaitrace/examples): runnable agents per framework (no model API key needed)
+- [Docs on GitHub](https://github.com/nexaitrace/docs): the same docs, guides, install files and Terraform/Helm
+  templates as Markdown, for networks where nexaitrace.com is blocked
 
 ## Guides
 - [Monitor LangChain and LangGraph agents with OpenTelemetry](https://nexaitrace.com/guides/langgraph): Trace LangChain and LangGraph agents step by step: model calls, tool calls, failures, tokens and cost, self-hosted in your own cloud with NexAITrace.

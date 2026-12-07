@@ -42,6 +42,10 @@ Not necessarily. Three ways in: a launcher that adds OpenTelemetry to a Python a
 
 Yes, that is what our step-by-step install instructions for AI coding agents are for. Ask your coding agent: "Install NexAITrace and connect this app, following https://github.com/nexaitrace/docs/blob/main/install/AGENTS.md". It starts NexAITrace with Docker, fills in the settings (including your first project and its key) and connects your app, with no browser step. You then sign in to see the runs.
 
+## Our company network blocks nexaitrace.com. Where else are the docs?
+
+On GitHub: [github.com/nexaitrace/docs](https://github.com/nexaitrace/docs) has the same docs, set-up guides, install files, and Terraform and Helm templates, and its AGENTS.md lets an AI coding agent install NexAITrace from there. The container image is on GitHub too: ghcr.io/nexaitrace/nexaitrace.
+
 ## Can you help us try it on our own agent?
 
 Yes: the free AI Agent Health Check. We set NexAITrace up with you in your cloud on a call, connect one agent, and after a week send a short report on silent failures, slow steps, cost and personal data in answers. [Free health check](https://github.com/nexaitrace/docs/blob/main/docs/health-check.md).
