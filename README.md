@@ -40,6 +40,10 @@ OTEL_EXPORTER_OTLP_ENDPOINT=https://<your-nexaitrace-host>
 OTEL_EXPORTER_OTLP_HEADERS=Authorization=Bearer%20nxt_xxxxxxxx   # the project's ingestion key
 ```
 
+Python shortcut: `pip install nexaitrace`, then `nexaitrace.init(service_name="my-agent")` (reads
+`NEXAITRACE_ENDPOINT` and `NEXAITRACE_KEY`): [nexaitrace-python](https://github.com/nexaitrace/nexaitrace-python).
+Claude Code users can add the [NexAITrace skill and plugin](https://github.com/nexaitrace/skills).
+
 Or without OpenTelemetry: point your model client's base URL at the [LLM gateway](docs/gateway.md), or put the
 [MCP proxy](docs/mcp.md) in front of your MCP servers.
 
