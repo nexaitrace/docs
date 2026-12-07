@@ -68,6 +68,7 @@ and the [guides](guides/README.md). Runnable examples: [github.com/nexaitrace/ex
 | FAQ | [docs/faq.md](docs/faq.md) |
 | Free AI Agent Health Check | [docs/health-check.md](docs/health-check.md) |
 | About | [docs/about.md](docs/about.md) |
+| Free tools: tool schema converter (OpenAI, Anthropic, Gemini, MCP) and agent trace checker, runnable with Node | [tools/](tools/README.md) |
 | Summary for AI assistants | [llms.txt](llms.txt) |
 
 ## Editions
@@ -89,5 +90,5 @@ hello@nexsevai.com · WhatsApp +91 70106 03508 · [LinkedIn](https://www.linkedi
 
 Found something wrong or unclear in these docs? Open an issue here.
 
-The install files in `install/` and the templates in `deploy/` may be copied and changed freely for running
-NexAITrace. The documentation text is © NexSevai Technologies.
+The install files in `install/`, the templates in `deploy/` and the tools in `tools/` may be copied, changed and
+used freely. The documentation text is © NexSevai Technologies.

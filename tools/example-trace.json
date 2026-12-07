@@ -1,0 +1,2222 @@
+{
+ "resourceSpans": [
+  {
+   "resource": {
+    "attributes": [
+     {
+      "key": "telemetry.sdk.language",
+      "value": {
+       "stringValue": "python"
+      }
+     },
+     {
+      "key": "telemetry.sdk.name",
+      "value": {
+       "stringValue": "opentelemetry"
+      }
+     },
+     {
+      "key": "telemetry.sdk.version",
+      "value": {
+       "stringValue": "1.45.2"
+      }
+     },
+     {
+      "key": "service.instance.id",
+      "value": {
+       "stringValue": "55eb5349-faaa-4481-8bfb-ff66639ddaec"
+      }
+     },
+     {
+      "key": "service.name",
+      "value": {
+       "stringValue": "support-bot"
+      }
+     },
+     {
+      "key": "service.version",
+      "value": {
+       "stringValue": "1.4.2"
+      }
+     }
+    ]
+   },
+   "scopeSpans": [
+    {
+     "scope": {
+      "name": "opentelemetry.instrumentation.langchain",
+      "version": "0.63.1"
+     },
+     "spans": [
+      {
+       "traceId": "b8a52fa3006ca48dadecd5a3084007ad",
+       "spanId": "fb4e2f276cc58856",
+       "parentSpanId": "a594dfb6d04a736e",
+       "name": "ChatOpenAI.chat",
+       "kind": "SPAN_KIND_CLIENT",
+       "startTimeUnixNano": "1796212488731413600",
+       "endTimeUnixNano": "1796212488893129600",
+       "attributes": [
+        {
+         "key": "traceloop.workflow.name",
+         "value": {
+          "stringValue": "LangGraph"
+         }
+        },
+        {
+         "key": "traceloop.entity.path",
+         "value": {
+          "stringValue": "model"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.ls_integration",
+         "value": {
+          "stringValue": "langchain_chat_model"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.langgraph_step",
+         "value": {
+          "intValue": "1"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.langgraph_node",
+         "value": {
+          "stringValue": "model"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.langgraph_triggers",
+         "value": {
+          "arrayValue": {
+           "values": [
+            {
+             "stringValue": "branch:to:model"
+            }
+           ]
+          }
+         }
+        },
+        {
+         "key": "traceloop.association.properties.langgraph_path",
+         "value": {
+          "arrayValue": {
+           "values": [
+            {
+             "stringValue": "__pregel_pull"
+            },
+            {
+             "stringValue": "model"
+            }
+           ]
+          }
+         }
+        },
+        {
+         "key": "traceloop.association.properties.langgraph_checkpoint_ns",
+         "value": {
+          "stringValue": "model:5a385c1f-0a65-76d5-63a7-b04109f6d3b4"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.checkpoint_ns",
+         "value": {
+          "stringValue": "model:5a385c1f-0a65-76d5-63a7-b04109f6d3b4"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.ls_provider",
+         "value": {
+          "stringValue": "openai"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.ls_model_name",
+         "value": {
+          "stringValue": "gpt-4o-mini"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.ls_model_type",
+         "value": {
+          "stringValue": "chat"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.lc_versions",
+         "value": {
+          "stringValue": "{\"langchain-core\": \"1.8.4\", \"langchain\": \"1.5.2\", \"langchain-openai\": \"1.8.5\"}"
+         }
+        },
+        {
+         "key": "gen_ai.provider.name",
+         "value": {
+          "stringValue": "openai"
+         }
+        },
+        {
+         "key": "gen_ai.operation.name",
+         "value": {
+          "stringValue": "chat"
+         }
+        },
+        {
+         "key": "gen_ai.tool.definitions",
+         "value": {
+          "stringValue": "[{\"name\": \"get_weather\", \"description\": \"Current weather for a city.\", \"parameters\": {\"properties\": {\"city\": {\"type\": \"string\"}}, \"required\": [\"city\"], \"type\": \"object\"}}]"
+         }
+        },
+        {
+         "key": "gen_ai.request.model",
+         "value": {
+          "stringValue": "gpt-4o-mini"
+         }
+        },
+        {
+         "key": "gen_ai.system_instructions",
+         "value": {
+          "stringValue": "[{\"type\": \"text\", \"content\": \"You answer weather questions.\"}]"
+         }
+        },
+        {
+         "key": "gen_ai.input.messages",
+         "value": {
+          "stringValue": "[{\"role\": \"user\", \"parts\": [{\"type\": \"text\", \"content\": \"What's the weather in Paris?\"}]}]"
+         }
+        },
+        {
+         "key": "gen_ai.response.model",
+         "value": {
+          "stringValue": "gpt-4o-mini"
+         }
+        },
+        {
+         "key": "gen_ai.response.id",
+         "value": {
+          "stringValue": "chatcmpl-fake1796212488861"
+         }
+        },
+        {
+         "key": "gen_ai.usage.input_tokens",
+         "value": {
+          "intValue": "100"
+         }
+        },
+        {
+         "key": "gen_ai.usage.output_tokens",
+         "value": {
+          "intValue": "20"
+         }
+        },
+        {
+         "key": "gen_ai.usage.total_tokens",
+         "value": {
+          "intValue": "120"
+         }
+        },
+        {
+         "key": "gen_ai.output.messages",
+         "value": {
+          "stringValue": "[{\"role\": \"assistant\", \"parts\": [{\"type\": \"tool_call\", \"id\": \"call_fake_1\", \"name\": \"get_weather\", \"arguments\": {\"city\": \"Paris\"}}], \"finish_reason\": \"tool_call\"}]"
+         }
+        },
+        {
+         "key": "gen_ai.response.finish_reasons",
+         "value": {
+          "arrayValue": {
+           "values": [
+            {
+             "stringValue": "tool_call"
+            }
+           ]
+          }
+         }
+        }
+       ],
+       "status": {},
+       "flags": 256
+      },
+      {
+       "traceId": "b8a52fa3006ca48dadecd5a3084007ad",
+       "spanId": "a594dfb6d04a736e",
+       "parentSpanId": "1a6eaaccd16ee373",
+       "name": "execute_task model",
+       "kind": "SPAN_KIND_INTERNAL",
+       "startTimeUnixNano": "1796212488726879400",
+       "endTimeUnixNano": "1796212488894429900",
+       "attributes": [
+        {
+         "key": "traceloop.workflow.name",
+         "value": {
+          "stringValue": "LangGraph"
+         }
+        },
+        {
+         "key": "traceloop.entity.path",
+         "value": {
+          "stringValue": ""
+         }
+        },
+        {
+         "key": "traceloop.association.properties.ls_integration",
+         "value": {
+          "stringValue": "langchain_create_agent"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.langgraph_step",
+         "value": {
+          "intValue": "1"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.langgraph_node",
+         "value": {
+          "stringValue": "model"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.langgraph_triggers",
+         "value": {
+          "arrayValue": {
+           "values": [
+            {
+             "stringValue": "branch:to:model"
+            }
+           ]
+          }
+         }
+        },
+        {
+         "key": "traceloop.association.properties.langgraph_path",
+         "value": {
+          "arrayValue": {
+           "values": [
+            {
+             "stringValue": "__pregel_pull"
+            },
+            {
+             "stringValue": "model"
+            }
+           ]
+          }
+         }
+        },
+        {
+         "key": "traceloop.association.properties.langgraph_checkpoint_ns",
+         "value": {
+          "stringValue": "model:5a385c1f-0a65-76d5-63a7-b04109f6d3b4"
+         }
+        },
+        {
+         "key": "traceloop.span.kind",
+         "value": {
+          "stringValue": "task"
+         }
+        },
+        {
+         "key": "traceloop.entity.name",
+         "value": {
+          "stringValue": "model"
+         }
+        },
+        {
+         "key": "gen_ai.provider.name",
+         "value": {
+          "stringValue": "langgraph"
+         }
+        },
+        {
+         "key": "gen_ai.operation.name",
+         "value": {
+          "stringValue": "execute_task"
+         }
+        },
+        {
+         "key": "gen_ai.task.name",
+         "value": {
+          "stringValue": "model"
+         }
+        },
+        {
+         "key": "gen_ai.task.id",
+         "value": {
+          "stringValue": "01a2369b-7a16-7594-88db-ab233c4c94ba"
+         }
+        },
+        {
+         "key": "gen_ai.task.parent.id",
+         "value": {
+          "stringValue": "01a2369b-7a12-708e-bbfb-a64ca37cf659"
+         }
+        },
+        {
+         "key": "traceloop.entity.input",
+         "value": {
+          "stringValue": "{\"inputs\": {\"messages\": [{\"lc\": 1, \"type\": \"constructor\", \"id\": [\"langchain\", \"schema\", \"messages\", \"HumanMessage\"], \"kwargs\": {\"content\": \"What's the weather in Paris?\", \"type\": \"human\", \"id\": \"d0a8dae8-fdf1-490c-8146-0b4d1ff01f63\"}}]}, \"tags\": [\"graph:step:1\"], \"metadata\": {\"ls_integration\": \"langchain_create_agent\", \"langgraph_step\": 1, \"langgraph_node\": \"model\", \"langgraph_triggers\": [\"branch:to:model\"], \"langgraph_path\": [\"__pregel_pull\", \"model\"], \"langgraph_checkpoint_ns\": \"model:5a385c1f-0a65-76d5-63a7-b04109f6d3b4\"}, \"kwargs\": {\"name\": \"model\"}}"
+         }
+        },
+        {
+         "key": "gen_ai.task.input",
+         "value": {
+          "stringValue": "{\"inputs\": {\"messages\": [{\"lc\": 1, \"type\": \"constructor\", \"id\": [\"langchain\", \"schema\", \"messages\", \"HumanMessage\"], \"kwargs\": {\"content\": \"What's the weather in Paris?\", \"type\": \"human\", \"id\": \"d0a8dae8-fdf1-490c-8146-0b4d1ff01f63\"}}]}, \"tags\": [\"graph:step:1\"], \"metadata\": {\"ls_integration\": \"langchain_create_agent\", \"langgraph_step\": 1, \"langgraph_node\": \"model\", \"langgraph_triggers\": [\"branch:to:model\"], \"langgraph_path\": [\"__pregel_pull\", \"model\"], \"langgraph_checkpoint_ns\": \"model:5a385c1f-0a65-76d5-63a7-b04109f6d3b4\"}, \"kwargs\": {\"name\": \"model\"}}"
+         }
+        },
+        {
+         "key": "gen_ai.task.status",
+         "value": {
+          "stringValue": "success"
+         }
+        },
+        {
+         "key": "traceloop.entity.output",
+         "value": {
+          "stringValue": "{\"outputs\": [{\"graph\": null, \"update\": {\"messages\": [{\"lc\": 1, \"type\": \"constructor\", \"id\": [\"langchain\", \"schema\", \"messages\", \"AIMessage\"], \"kwargs\": {\"content\": \"\", \"additional_kwargs\": {\"refusal\": null}, \"response_metadata\": {\"token_usage\": {\"completion_tokens\": 20, \"prompt_tokens\": 100, \"total_tokens\": 120, \"completion_tokens_details\": null, \"prompt_tokens_details\": null}, \"model_provider\": \"openai\", \"model_name\": \"gpt-4o-mini\", \"system_fingerprint\": \"fp_fake\", \"id\": \"chatcmpl-fake1796212488861\", \"finish_reason\": \"tool_calls\", \"logprobs\": null, \"normalized_finish_reason\": \"tool_call\"}, \"type\": \"ai\", \"id\": \"lc_run--01a2369b-7a1b-7431-8595-499d31728049-0\", \"tool_calls\": [{\"name\": \"get_weather\", \"args\": {\"city\": \"Paris\"}, \"id\": \"call_fake_1\", \"type\": \"tool_call\"}], \"usage_metadata\": {\"input_tokens\": 100, \"output_tokens\": 20, \"total_tokens\": 120, \"input_token_details\": {}, \"output_token_details\": {}}, \"invalid_tool_calls\": []}}]}, \"resume\": null, \"goto\": []}], \"kwargs\": {\"tags\": [\"graph:step:1\"]}}"
+         }
+        },
+        {
+         "key": "gen_ai.task.output",
+         "value": {
+          "stringValue": "{\"outputs\": [{\"graph\": null, \"update\": {\"messages\": [{\"lc\": 1, \"type\": \"constructor\", \"id\": [\"langchain\", \"schema\", \"messages\", \"AIMessage\"], \"kwargs\": {\"content\": \"\", \"additional_kwargs\": {\"refusal\": null}, \"response_metadata\": {\"token_usage\": {\"completion_tokens\": 20, \"prompt_tokens\": 100, \"total_tokens\": 120, \"completion_tokens_details\": null, \"prompt_tokens_details\": null}, \"model_provider\": \"openai\", \"model_name\": \"gpt-4o-mini\", \"system_fingerprint\": \"fp_fake\", \"id\": \"chatcmpl-fake1796212488861\", \"finish_reason\": \"tool_calls\", \"logprobs\": null, \"normalized_finish_reason\": \"tool_call\"}, \"type\": \"ai\", \"id\": \"lc_run--01a2369b-7a1b-7431-8595-499d31728049-0\", \"tool_calls\": [{\"name\": \"get_weather\", \"args\": {\"city\": \"Paris\"}, \"id\": \"call_fake_1\", \"type\": \"tool_call\"}], \"usage_metadata\": {\"input_tokens\": 100, \"output_tokens\": 20, \"total_tokens\": 120, \"input_token_details\": {}, \"output_token_details\": {}}, \"invalid_tool_calls\": []}}]}, \"resume\": null, \"goto\": []}], \"kwargs\": {\"tags\": [\"graph:step:1\"]}}"
+         }
+        }
+       ],
+       "status": {},
+       "flags": 256
+      },
+      {
+       "traceId": "b8a52fa3006ca48dadecd5a3084007ad",
+       "spanId": "64ed8ffa1abd303b",
+       "parentSpanId": "c3650780dde2a133",
+       "name": "execute_tool get_weather",
+       "kind": "SPAN_KIND_INTERNAL",
+       "startTimeUnixNano": "1796212488901134600",
+       "endTimeUnixNano": "1796212488903350100",
+       "attributes": [
+        {
+         "key": "traceloop.workflow.name",
+         "value": {
+          "stringValue": "LangGraph"
+         }
+        },
+        {
+         "key": "traceloop.entity.path",
+         "value": {
+          "stringValue": "tools"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.ls_integration",
+         "value": {
+          "stringValue": "langchain_create_agent"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.langgraph_step",
+         "value": {
+          "intValue": "2"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.langgraph_node",
+         "value": {
+          "stringValue": "tools"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.langgraph_triggers",
+         "value": {
+          "arrayValue": {
+           "values": [
+            {
+             "stringValue": "__pregel_push"
+            }
+           ]
+          }
+         }
+        },
+        {
+         "key": "traceloop.association.properties.langgraph_path",
+         "value": {
+          "arrayValue": {
+           "values": [
+            {
+             "stringValue": "__pregel_push"
+            },
+            {
+             "stringValue": "0"
+            },
+            {
+             "stringValue": "False"
+            }
+           ]
+          }
+         }
+        },
+        {
+         "key": "traceloop.association.properties.langgraph_checkpoint_ns",
+         "value": {
+          "stringValue": "tools:3411872b-8f42-7f41-9b31-3dc7d699fcd6"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.checkpoint_ns",
+         "value": {
+          "stringValue": "tools:3411872b-8f42-7f41-9b31-3dc7d699fcd6"
+         }
+        },
+        {
+         "key": "traceloop.span.kind",
+         "value": {
+          "stringValue": "tool"
+         }
+        },
+        {
+         "key": "traceloop.entity.name",
+         "value": {
+          "stringValue": "get_weather"
+         }
+        },
+        {
+         "key": "gen_ai.provider.name",
+         "value": {
+          "stringValue": "langgraph"
+         }
+        },
+        {
+         "key": "gen_ai.operation.name",
+         "value": {
+          "stringValue": "execute_tool"
+         }
+        },
+        {
+         "key": "gen_ai.tool.name",
+         "value": {
+          "stringValue": "get_weather"
+         }
+        },
+        {
+         "key": "gen_ai.tool.type",
+         "value": {
+          "stringValue": "function"
+         }
+        },
+        {
+         "key": "gen_ai.tool.description",
+         "value": {
+          "stringValue": "Current weather for a city."
+         }
+        },
+        {
+         "key": "traceloop.entity.input",
+         "value": {
+          "stringValue": "{\"input_str\": \"{'city': 'Paris'}\", \"tags\": [\"seq:step:1\"], \"metadata\": {\"ls_integration\": \"langchain_create_agent\", \"langgraph_step\": 2, \"langgraph_node\": \"tools\", \"langgraph_triggers\": [\"__pregel_push\"], \"langgraph_path\": [\"__pregel_push\", 0, false], \"langgraph_checkpoint_ns\": \"tools:3411872b-8f42-7f41-9b31-3dc7d699fcd6\", \"checkpoint_ns\": \"tools:3411872b-8f42-7f41-9b31-3dc7d699fcd6\"}, \"inputs\": {\"city\": \"Paris\"}, \"kwargs\": {\"color\": \"green\", \"name\": null, \"tool_call_id\": \"call_fake_1\"}}"
+         }
+        },
+        {
+         "key": "gen_ai.tool.call.arguments",
+         "value": {
+          "stringValue": "{\"input_str\": \"{'city': 'Paris'}\", \"tags\": [\"seq:step:1\"], \"metadata\": {\"ls_integration\": \"langchain_create_agent\", \"langgraph_step\": 2, \"langgraph_node\": \"tools\", \"langgraph_triggers\": [\"__pregel_push\"], \"langgraph_path\": [\"__pregel_push\", 0, false], \"langgraph_checkpoint_ns\": \"tools:3411872b-8f42-7f41-9b31-3dc7d699fcd6\", \"checkpoint_ns\": \"tools:3411872b-8f42-7f41-9b31-3dc7d699fcd6\"}, \"inputs\": {\"city\": \"Paris\"}, \"kwargs\": {\"color\": \"green\", \"name\": null, \"tool_call_id\": \"call_fake_1\"}}"
+         }
+        },
+        {
+         "key": "gen_ai.task.status",
+         "value": {
+          "stringValue": "success"
+         }
+        },
+        {
+         "key": "traceloop.entity.output",
+         "value": {
+          "stringValue": "{\"output\": {\"lc\": 1, \"type\": \"constructor\", \"id\": [\"langchain\", \"schema\", \"messages\", \"ToolMessage\"], \"kwargs\": {\"content\": \"Sunny, 21 C in Paris\", \"type\": \"tool\", \"name\": \"get_weather\", \"tool_call_id\": \"call_fake_1\", \"status\": \"success\"}}, \"kwargs\": {\"tags\": [\"seq:step:1\"], \"color\": \"green\", \"name\": \"get_weather\"}}"
+         }
+        },
+        {
+         "key": "gen_ai.tool.call.result",
+         "value": {
+          "stringValue": "{\"output\": {\"lc\": 1, \"type\": \"constructor\", \"id\": [\"langchain\", \"schema\", \"messages\", \"ToolMessage\"], \"kwargs\": {\"content\": \"Sunny, 21 C in Paris\", \"type\": \"tool\", \"name\": \"get_weather\", \"tool_call_id\": \"call_fake_1\", \"status\": \"success\"}}, \"kwargs\": {\"tags\": [\"seq:step:1\"], \"color\": \"green\", \"name\": \"get_weather\"}}"
+         }
+        }
+       ],
+       "status": {},
+       "flags": 256
+      },
+      {
+       "traceId": "b8a52fa3006ca48dadecd5a3084007ad",
+       "spanId": "c3650780dde2a133",
+       "parentSpanId": "1a6eaaccd16ee373",
+       "name": "execute_task tools",
+       "kind": "SPAN_KIND_INTERNAL",
+       "startTimeUnixNano": "1796212488896002700",
+       "endTimeUnixNano": "1796212488905703700",
+       "attributes": [
+        {
+         "key": "traceloop.workflow.name",
+         "value": {
+          "stringValue": "LangGraph"
+         }
+        },
+        {
+         "key": "traceloop.entity.path",
+         "value": {
+          "stringValue": ""
+         }
+        },
+        {
+         "key": "traceloop.association.properties.ls_integration",
+         "value": {
+          "stringValue": "langchain_create_agent"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.langgraph_step",
+         "value": {
+          "intValue": "2"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.langgraph_node",
+         "value": {
+          "stringValue": "tools"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.langgraph_triggers",
+         "value": {
+          "arrayValue": {
+           "values": [
+            {
+             "stringValue": "__pregel_push"
+            }
+           ]
+          }
+         }
+        },
+        {
+         "key": "traceloop.association.properties.langgraph_path",
+         "value": {
+          "arrayValue": {
+           "values": [
+            {
+             "stringValue": "__pregel_push"
+            },
+            {
+             "stringValue": "0"
+            },
+            {
+             "stringValue": "False"
+            }
+           ]
+          }
+         }
+        },
+        {
+         "key": "traceloop.association.properties.langgraph_checkpoint_ns",
+         "value": {
+          "stringValue": "tools:3411872b-8f42-7f41-9b31-3dc7d699fcd6"
+         }
+        },
+        {
+         "key": "traceloop.span.kind",
+         "value": {
+          "stringValue": "task"
+         }
+        },
+        {
+         "key": "traceloop.entity.name",
+         "value": {
+          "stringValue": "tools"
+         }
+        },
+        {
+         "key": "gen_ai.provider.name",
+         "value": {
+          "stringValue": "langgraph"
+         }
+        },
+        {
+         "key": "gen_ai.operation.name",
+         "value": {
+          "stringValue": "execute_task"
+         }
+        },
+        {
+         "key": "gen_ai.task.name",
+         "value": {
+          "stringValue": "tools"
+         }
+        },
+        {
+         "key": "gen_ai.task.id",
+         "value": {
+          "stringValue": "01a2369b-7abf-7343-a231-f3059c8094d8"
+         }
+        },
+        {
+         "key": "gen_ai.task.parent.id",
+         "value": {
+          "stringValue": "01a2369b-7a12-708e-bbfb-a64ca37cf659"
+         }
+        },
+        {
+         "key": "traceloop.entity.input",
+         "value": {
+          "stringValue": "{\"inputs\": [{\"name\": \"get_weather\", \"args\": {\"city\": \"Paris\"}, \"id\": \"call_fake_1\", \"type\": \"tool_call\"}], \"tags\": [\"graph:step:2\"], \"metadata\": {\"ls_integration\": \"langchain_create_agent\", \"langgraph_step\": 2, \"langgraph_node\": \"tools\", \"langgraph_triggers\": [\"__pregel_push\"], \"langgraph_path\": [\"__pregel_push\", 0, false], \"langgraph_checkpoint_ns\": \"tools:3411872b-8f42-7f41-9b31-3dc7d699fcd6\"}, \"kwargs\": {\"name\": \"tools\"}}"
+         }
+        },
+        {
+         "key": "gen_ai.task.input",
+         "value": {
+          "stringValue": "{\"inputs\": [{\"name\": \"get_weather\", \"args\": {\"city\": \"Paris\"}, \"id\": \"call_fake_1\", \"type\": \"tool_call\"}], \"tags\": [\"graph:step:2\"], \"metadata\": {\"ls_integration\": \"langchain_create_agent\", \"langgraph_step\": 2, \"langgraph_node\": \"tools\", \"langgraph_triggers\": [\"__pregel_push\"], \"langgraph_path\": [\"__pregel_push\", 0, false], \"langgraph_checkpoint_ns\": \"tools:3411872b-8f42-7f41-9b31-3dc7d699fcd6\"}, \"kwargs\": {\"name\": \"tools\"}}"
+         }
+        },
+        {
+         "key": "gen_ai.task.status",
+         "value": {
+          "stringValue": "success"
+         }
+        },
+        {
+         "key": "traceloop.entity.output",
+         "value": {
+          "stringValue": "{\"outputs\": {\"messages\": [{\"lc\": 1, \"type\": \"constructor\", \"id\": [\"langchain\", \"schema\", \"messages\", \"ToolMessage\"], \"kwargs\": {\"content\": \"Sunny, 21 C in Paris\", \"type\": \"tool\", \"name\": \"get_weather\", \"id\": \"2c12c632-9a45-40e6-a855-425ff458dec5\", \"tool_call_id\": \"call_fake_1\", \"status\": \"success\"}}]}, \"kwargs\": {\"tags\": [\"graph:step:2\"]}}"
+         }
+        },
+        {
+         "key": "gen_ai.task.output",
+         "value": {
+          "stringValue": "{\"outputs\": {\"messages\": [{\"lc\": 1, \"type\": \"constructor\", \"id\": [\"langchain\", \"schema\", \"messages\", \"ToolMessage\"], \"kwargs\": {\"content\": \"Sunny, 21 C in Paris\", \"type\": \"tool\", \"name\": \"get_weather\", \"id\": \"2c12c632-9a45-40e6-a855-425ff458dec5\", \"tool_call_id\": \"call_fake_1\", \"status\": \"success\"}}]}, \"kwargs\": {\"tags\": [\"graph:step:2\"]}}"
+         }
+        }
+       ],
+       "status": {},
+       "flags": 256
+      },
+      {
+       "traceId": "b8a52fa3006ca48dadecd5a3084007ad",
+       "spanId": "d928749519b0fe4b",
+       "parentSpanId": "f0bdc2e6e89192f5",
+       "name": "ChatOpenAI.chat",
+       "kind": "SPAN_KIND_CLIENT",
+       "startTimeUnixNano": "1796212488911879400",
+       "endTimeUnixNano": "1796212488929457900",
+       "attributes": [
+        {
+         "key": "traceloop.workflow.name",
+         "value": {
+          "stringValue": "LangGraph"
+         }
+        },
+        {
+         "key": "traceloop.entity.path",
+         "value": {
+          "stringValue": "model"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.ls_integration",
+         "value": {
+          "stringValue": "langchain_chat_model"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.langgraph_step",
+         "value": {
+          "intValue": "3"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.langgraph_node",
+         "value": {
+          "stringValue": "model"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.langgraph_triggers",
+         "value": {
+          "arrayValue": {
+           "values": [
+            {
+             "stringValue": "branch:to:model"
+            }
+           ]
+          }
+         }
+        },
+        {
+         "key": "traceloop.association.properties.langgraph_path",
+         "value": {
+          "arrayValue": {
+           "values": [
+            {
+             "stringValue": "__pregel_pull"
+            },
+            {
+             "stringValue": "model"
+            }
+           ]
+          }
+         }
+        },
+        {
+         "key": "traceloop.association.properties.langgraph_checkpoint_ns",
+         "value": {
+          "stringValue": "model:e3cfb560-b7bb-38ce-feed-442670e63a54"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.checkpoint_ns",
+         "value": {
+          "stringValue": "model:e3cfb560-b7bb-38ce-feed-442670e63a54"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.ls_provider",
+         "value": {
+          "stringValue": "openai"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.ls_model_name",
+         "value": {
+          "stringValue": "gpt-4o-mini"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.ls_model_type",
+         "value": {
+          "stringValue": "chat"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.lc_versions",
+         "value": {
+          "stringValue": "{\"langchain-core\": \"1.8.4\", \"langchain\": \"1.5.2\", \"langchain-openai\": \"1.8.5\"}"
+         }
+        },
+        {
+         "key": "gen_ai.provider.name",
+         "value": {
+          "stringValue": "openai"
+         }
+        },
+        {
+         "key": "gen_ai.operation.name",
+         "value": {
+          "stringValue": "chat"
+         }
+        },
+        {
+         "key": "gen_ai.tool.definitions",
+         "value": {
+          "stringValue": "[{\"name\": \"get_weather\", \"description\": \"Current weather for a city.\", \"parameters\": {\"properties\": {\"city\": {\"type\": \"string\"}}, \"required\": [\"city\"], \"type\": \"object\"}}]"
+         }
+        },
+        {
+         "key": "gen_ai.request.model",
+         "value": {
+          "stringValue": "gpt-4o-mini"
+         }
+        },
+        {
+         "key": "gen_ai.system_instructions",
+         "value": {
+          "stringValue": "[{\"type\": \"text\", \"content\": \"You answer weather questions.\"}]"
+         }
+        },
+        {
+         "key": "gen_ai.input.messages",
+         "value": {
+          "stringValue": "[{\"role\": \"user\", \"parts\": [{\"type\": \"text\", \"content\": \"What's the weather in Paris?\"}]}, {\"role\": \"assistant\", \"parts\": [{\"type\": \"tool_call\", \"id\": \"call_fake_1\", \"name\": \"get_weather\", \"arguments\": {\"city\": \"Paris\"}}]}, {\"role\": \"tool\", \"parts\": [{\"type\": \"tool_call_response\", \"id\": \"call_fake_1\", \"response\": \"Sunny, 21 C in Paris\"}]}]"
+         }
+        },
+        {
+         "key": "gen_ai.response.model",
+         "value": {
+          "stringValue": "gpt-4o-mini"
+         }
+        },
+        {
+         "key": "gen_ai.response.id",
+         "value": {
+          "stringValue": "chatcmpl-fake1796212488923"
+         }
+        },
+        {
+         "key": "gen_ai.usage.input_tokens",
+         "value": {
+          "intValue": "150"
+         }
+        },
+        {
+         "key": "gen_ai.usage.output_tokens",
+         "value": {
+          "intValue": "30"
+         }
+        },
+        {
+         "key": "gen_ai.usage.total_tokens",
+         "value": {
+          "intValue": "180"
+         }
+        },
+        {
+         "key": "gen_ai.output.messages",
+         "value": {
+          "stringValue": "[{\"role\": \"assistant\", \"parts\": [{\"type\": \"text\", \"content\": \"It is sunny and 21 C in Paris.\"}], \"finish_reason\": \"stop\"}]"
+         }
+        },
+        {
+         "key": "gen_ai.response.finish_reasons",
+         "value": {
+          "arrayValue": {
+           "values": [
+            {
+             "stringValue": "stop"
+            }
+           ]
+          }
+         }
+        }
+       ],
+       "status": {},
+       "flags": 256
+      },
+      {
+       "traceId": "b8a52fa3006ca48dadecd5a3084007ad",
+       "spanId": "f0bdc2e6e89192f5",
+       "parentSpanId": "1a6eaaccd16ee373",
+       "name": "execute_task model",
+       "kind": "SPAN_KIND_INTERNAL",
+       "startTimeUnixNano": "1796212488909320900",
+       "endTimeUnixNano": "1796212488930467900",
+       "attributes": [
+        {
+         "key": "traceloop.workflow.name",
+         "value": {
+          "stringValue": "LangGraph"
+         }
+        },
+        {
+         "key": "traceloop.entity.path",
+         "value": {
+          "stringValue": ""
+         }
+        },
+        {
+         "key": "traceloop.association.properties.ls_integration",
+         "value": {
+          "stringValue": "langchain_create_agent"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.langgraph_step",
+         "value": {
+          "intValue": "3"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.langgraph_node",
+         "value": {
+          "stringValue": "model"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.langgraph_triggers",
+         "value": {
+          "arrayValue": {
+           "values": [
+            {
+             "stringValue": "branch:to:model"
+            }
+           ]
+          }
+         }
+        },
+        {
+         "key": "traceloop.association.properties.langgraph_path",
+         "value": {
+          "arrayValue": {
+           "values": [
+            {
+             "stringValue": "__pregel_pull"
+            },
+            {
+             "stringValue": "model"
+            }
+           ]
+          }
+         }
+        },
+        {
+         "key": "traceloop.association.properties.langgraph_checkpoint_ns",
+         "value": {
+          "stringValue": "model:e3cfb560-b7bb-38ce-feed-442670e63a54"
+         }
+        },
+        {
+         "key": "traceloop.span.kind",
+         "value": {
+          "stringValue": "task"
+         }
+        },
+        {
+         "key": "traceloop.entity.name",
+         "value": {
+          "stringValue": "model"
+         }
+        },
+        {
+         "key": "gen_ai.provider.name",
+         "value": {
+          "stringValue": "langgraph"
+         }
+        },
+        {
+         "key": "gen_ai.operation.name",
+         "value": {
+          "stringValue": "execute_task"
+         }
+        },
+        {
+         "key": "gen_ai.task.name",
+         "value": {
+          "stringValue": "model"
+         }
+        },
+        {
+         "key": "gen_ai.task.id",
+         "value": {
+          "stringValue": "01a2369b-7acd-7785-afad-483aa1d82a32"
+         }
+        },
+        {
+         "key": "gen_ai.task.parent.id",
+         "value": {
+          "stringValue": "01a2369b-7a12-708e-bbfb-a64ca37cf659"
+         }
+        },
+        {
+         "key": "traceloop.entity.input",
+         "value": {
+          "stringValue": "{\"inputs\": {\"messages\": [{\"lc\": 1, \"type\": \"constructor\", \"id\": [\"langchain\", \"schema\", \"messages\", \"HumanMessage\"], \"kwargs\": {\"content\": \"What's the weather in Paris?\", \"type\": \"human\", \"id\": \"d0a8dae8-fdf1-490c-8146-0b4d1ff01f63\"}}, {\"lc\": 1, \"type\": \"constructor\", \"id\": [\"langchain\", \"schema\", \"messages\", \"AIMessage\"], \"kwargs\": {\"content\": \"\", \"additional_kwargs\": {\"refusal\": null}, \"response_metadata\": {\"token_usage\": {\"completion_tokens\": 20, \"prompt_tokens\": 100, \"total_tokens\": 120, \"completion_tokens_details\": null, \"prompt_tokens_details\": null}, \"model_provider\": \"openai\", \"model_name\": \"gpt-4o-mini\", \"system_fingerprint\": \"fp_fake\", \"id\": \"chatcmpl-fake1796212488861\", \"finish_reason\": \"tool_calls\", \"logprobs\": null, \"normalized_finish_reason\": \"tool_call\"}, \"type\": \"ai\", \"id\": \"lc_run--01a2369b-7a1b-7431-8595-499d31728049-0\", \"tool_calls\": [{\"name\": \"get_weather\", \"args\": {\"city\": \"Paris\"}, \"id\": \"call_fake_1\", \"type\": \"tool_call\"}], \"usage_metadata\": {\"input_tokens\": 100, \"output_tokens\": 20, \"total_tokens\": 120, \"input_token_details\": {}, \"output_token_details\": {}}, \"invalid_tool_calls\": []}}, {\"lc\": 1, \"type\": \"constructor\", \"id\": [\"langchain\", \"schema\", \"messages\", \"ToolMessage\"], \"kwargs\": {\"content\": \"Sunny, 21 C in Paris\", \"type\": \"tool\", \"name\": \"get_weather\", \"id\": \"2c12c632-9a45-40e6-a855-425ff458dec5\", \"tool_call_id\": \"call_fake_1\", \"status\": \"success\"}}]}, \"tags\": [\"graph:step:3\"], \"metadata\": {\"ls_integration\": \"langchain_create_agent\", \"langgraph_step\": 3, \"langgraph_node\": \"model\", \"langgraph_triggers\": [\"branch:to:model\"], \"langgraph_path\": [\"__pregel_pull\", \"model\"], \"langgraph_checkpoint_ns\": \"model:e3cfb560-b7bb-38ce-feed-442670e63a54\"}, \"kwargs\": {\"name\": \"model\"}}"
+         }
+        },
+        {
+         "key": "gen_ai.task.input",
+         "value": {
+          "stringValue": "{\"inputs\": {\"messages\": [{\"lc\": 1, \"type\": \"constructor\", \"id\": [\"langchain\", \"schema\", \"messages\", \"HumanMessage\"], \"kwargs\": {\"content\": \"What's the weather in Paris?\", \"type\": \"human\", \"id\": \"d0a8dae8-fdf1-490c-8146-0b4d1ff01f63\"}}, {\"lc\": 1, \"type\": \"constructor\", \"id\": [\"langchain\", \"schema\", \"messages\", \"AIMessage\"], \"kwargs\": {\"content\": \"\", \"additional_kwargs\": {\"refusal\": null}, \"response_metadata\": {\"token_usage\": {\"completion_tokens\": 20, \"prompt_tokens\": 100, \"total_tokens\": 120, \"completion_tokens_details\": null, \"prompt_tokens_details\": null}, \"model_provider\": \"openai\", \"model_name\": \"gpt-4o-mini\", \"system_fingerprint\": \"fp_fake\", \"id\": \"chatcmpl-fake1796212488861\", \"finish_reason\": \"tool_calls\", \"logprobs\": null, \"normalized_finish_reason\": \"tool_call\"}, \"type\": \"ai\", \"id\": \"lc_run--01a2369b-7a1b-7431-8595-499d31728049-0\", \"tool_calls\": [{\"name\": \"get_weather\", \"args\": {\"city\": \"Paris\"}, \"id\": \"call_fake_1\", \"type\": \"tool_call\"}], \"usage_metadata\": {\"input_tokens\": 100, \"output_tokens\": 20, \"total_tokens\": 120, \"input_token_details\": {}, \"output_token_details\": {}}, \"invalid_tool_calls\": []}}, {\"lc\": 1, \"type\": \"constructor\", \"id\": [\"langchain\", \"schema\", \"messages\", \"ToolMessage\"], \"kwargs\": {\"content\": \"Sunny, 21 C in Paris\", \"type\": \"tool\", \"name\": \"get_weather\", \"id\": \"2c12c632-9a45-40e6-a855-425ff458dec5\", \"tool_call_id\": \"call_fake_1\", \"status\": \"success\"}}]}, \"tags\": [\"graph:step:3\"], \"metadata\": {\"ls_integration\": \"langchain_create_agent\", \"langgraph_step\": 3, \"langgraph_node\": \"model\", \"langgraph_triggers\": [\"branch:to:model\"], \"langgraph_path\": [\"__pregel_pull\", \"model\"], \"langgraph_checkpoint_ns\": \"model:e3cfb560-b7bb-38ce-feed-442670e63a54\"}, \"kwargs\": {\"name\": \"model\"}}"
+         }
+        },
+        {
+         "key": "gen_ai.task.status",
+         "value": {
+          "stringValue": "success"
+         }
+        },
+        {
+         "key": "traceloop.entity.output",
+         "value": {
+          "stringValue": "{\"outputs\": [{\"graph\": null, \"update\": {\"messages\": [{\"lc\": 1, \"type\": \"constructor\", \"id\": [\"langchain\", \"schema\", \"messages\", \"AIMessage\"], \"kwargs\": {\"content\": \"It is sunny and 21 C in Paris.\", \"additional_kwargs\": {\"refusal\": null}, \"response_metadata\": {\"token_usage\": {\"completion_tokens\": 30, \"prompt_tokens\": 150, \"total_tokens\": 180, \"completion_tokens_details\": null, \"prompt_tokens_details\": null}, \"model_provider\": \"openai\", \"model_name\": \"gpt-4o-mini\", \"system_fingerprint\": \"fp_fake\", \"id\": \"chatcmpl-fake1796212488923\", \"finish_reason\": \"stop\", \"logprobs\": null, \"normalized_finish_reason\": \"stop\"}, \"type\": \"ai\", \"id\": \"lc_run--01a2369b-7acf-769a-b3c1-59025ce887db-0\", \"usage_metadata\": {\"input_tokens\": 150, \"output_tokens\": 30, \"total_tokens\": 180, \"input_token_details\": {}, \"output_token_details\": {}}, \"tool_calls\": [], \"invalid_tool_calls\": []}}]}, \"resume\": null, \"goto\": []}], \"kwargs\": {\"tags\": [\"graph:step:3\"]}}"
+         }
+        },
+        {
+         "key": "gen_ai.task.output",
+         "value": {
+          "stringValue": "{\"outputs\": [{\"graph\": null, \"update\": {\"messages\": [{\"lc\": 1, \"type\": \"constructor\", \"id\": [\"langchain\", \"schema\", \"messages\", \"AIMessage\"], \"kwargs\": {\"content\": \"It is sunny and 21 C in Paris.\", \"additional_kwargs\": {\"refusal\": null}, \"response_metadata\": {\"token_usage\": {\"completion_tokens\": 30, \"prompt_tokens\": 150, \"total_tokens\": 180, \"completion_tokens_details\": null, \"prompt_tokens_details\": null}, \"model_provider\": \"openai\", \"model_name\": \"gpt-4o-mini\", \"system_fingerprint\": \"fp_fake\", \"id\": \"chatcmpl-fake1796212488923\", \"finish_reason\": \"stop\", \"logprobs\": null, \"normalized_finish_reason\": \"stop\"}, \"type\": \"ai\", \"id\": \"lc_run--01a2369b-7acf-769a-b3c1-59025ce887db-0\", \"usage_metadata\": {\"input_tokens\": 150, \"output_tokens\": 30, \"total_tokens\": 180, \"input_token_details\": {}, \"output_token_details\": {}}, \"tool_calls\": [], \"invalid_tool_calls\": []}}]}, \"resume\": null, \"goto\": []}], \"kwargs\": {\"tags\": [\"graph:step:3\"]}}"
+         }
+        }
+       ],
+       "status": {},
+       "flags": 256
+      },
+      {
+       "traceId": "b8a52fa3006ca48dadecd5a3084007ad",
+       "spanId": "1a6eaaccd16ee373",
+       "parentSpanId": "eb05c55b9b1263db",
+       "name": "LangGraph.workflow",
+       "kind": "SPAN_KIND_INTERNAL",
+       "startTimeUnixNano": "1796212488723183000",
+       "endTimeUnixNano": "1796212488933938000",
+       "attributes": [
+        {
+         "key": "traceloop.workflow.name",
+         "value": {
+          "stringValue": "LangGraph"
+         }
+        },
+        {
+         "key": "traceloop.entity.path",
+         "value": {
+          "stringValue": ""
+         }
+        },
+        {
+         "key": "traceloop.association.properties.ls_integration",
+         "value": {
+          "stringValue": "langchain_create_agent"
+         }
+        },
+        {
+         "key": "traceloop.span.kind",
+         "value": {
+          "stringValue": "workflow"
+         }
+        },
+        {
+         "key": "traceloop.entity.name",
+         "value": {
+          "stringValue": "LangGraph"
+         }
+        },
+        {
+         "key": "gen_ai.provider.name",
+         "value": {
+          "stringValue": "langgraph"
+         }
+        },
+        {
+         "key": "gen_ai.operation.name",
+         "value": {
+          "stringValue": "invoke_agent"
+         }
+        },
+        {
+         "key": "gen_ai.agent.name",
+         "value": {
+          "stringValue": "LangGraph"
+         }
+        },
+        {
+         "key": "gen_ai.agent.id",
+         "value": {
+          "stringValue": "01a2369b-7a12-708e-bbfb-a64ca37cf659"
+         }
+        },
+        {
+         "key": "traceloop.entity.input",
+         "value": {
+          "stringValue": "{\"inputs\": {\"messages\": [{\"role\": \"user\", \"content\": \"What's the weather in Paris?\"}]}, \"tags\": [], \"metadata\": {\"ls_integration\": \"langchain_create_agent\"}, \"kwargs\": {\"name\": \"LangGraph\"}}"
+         }
+        },
+        {
+         "key": "gen_ai.task.input",
+         "value": {
+          "stringValue": "{\"inputs\": {\"messages\": [{\"role\": \"user\", \"content\": \"What's the weather in Paris?\"}]}, \"tags\": [], \"metadata\": {\"ls_integration\": \"langchain_create_agent\"}, \"kwargs\": {\"name\": \"LangGraph\"}}"
+         }
+        },
+        {
+         "key": "gen_ai.task.status",
+         "value": {
+          "stringValue": "success"
+         }
+        },
+        {
+         "key": "traceloop.entity.output",
+         "value": {
+          "stringValue": "{\"outputs\": {\"messages\": [{\"lc\": 1, \"type\": \"constructor\", \"id\": [\"langchain\", \"schema\", \"messages\", \"HumanMessage\"], \"kwargs\": {\"content\": \"What's the weather in Paris?\", \"type\": \"human\", \"id\": \"d0a8dae8-fdf1-490c-8146-0b4d1ff01f63\"}}, {\"lc\": 1, \"type\": \"constructor\", \"id\": [\"langchain\", \"schema\", \"messages\", \"AIMessage\"], \"kwargs\": {\"content\": \"\", \"additional_kwargs\": {\"refusal\": null}, \"response_metadata\": {\"token_usage\": {\"completion_tokens\": 20, \"prompt_tokens\": 100, \"total_tokens\": 120, \"completion_tokens_details\": null, \"prompt_tokens_details\": null}, \"model_provider\": \"openai\", \"model_name\": \"gpt-4o-mini\", \"system_fingerprint\": \"fp_fake\", \"id\": \"chatcmpl-fake1796212488861\", \"finish_reason\": \"tool_calls\", \"logprobs\": null, \"normalized_finish_reason\": \"tool_call\"}, \"type\": \"ai\", \"id\": \"lc_run--01a2369b-7a1b-7431-8595-499d31728049-0\", \"tool_calls\": [{\"name\": \"get_weather\", \"args\": {\"city\": \"Paris\"}, \"id\": \"call_fake_1\", \"type\": \"tool_call\"}], \"usage_metadata\": {\"input_tokens\": 100, \"output_tokens\": 20, \"total_tokens\": 120, \"input_token_details\": {}, \"output_token_details\": {}}, \"invalid_tool_calls\": []}}, {\"lc\": 1, \"type\": \"constructor\", \"id\": [\"langchain\", \"schema\", \"messages\", \"ToolMessage\"], \"kwargs\": {\"content\": \"Sunny, 21 C in Paris\", \"type\": \"tool\", \"name\": \"get_weather\", \"id\": \"2c12c632-9a45-40e6-a855-425ff458dec5\", \"tool_call_id\": \"call_fake_1\", \"status\": \"success\"}}, {\"lc\": 1, \"type\": \"constructor\", \"id\": [\"langchain\", \"schema\", \"messages\", \"AIMessage\"], \"kwargs\": {\"content\": \"It is sunny and 21 C in Paris.\", \"additional_kwargs\": {\"refusal\": null}, \"response_metadata\": {\"token_usage\": {\"completion_tokens\": 30, \"prompt_tokens\": 150, \"total_tokens\": 180, \"completion_tokens_details\": null, \"prompt_tokens_details\": null}, \"model_provider\": \"openai\", \"model_name\": \"gpt-4o-mini\", \"system_fingerprint\": \"fp_fake\", \"id\": \"chatcmpl-fake1796212488923\", \"finish_reason\": \"stop\", \"logprobs\": null, \"normalized_finish_reason\": \"stop\"}, \"type\": \"ai\", \"id\": \"lc_run--01a2369b-7acf-769a-b3c1-59025ce887db-0\", \"usage_metadata\": {\"input_tokens\": 150, \"output_tokens\": 30, \"total_tokens\": 180, \"input_token_details\": {}, \"output_token_details\": {}}, \"tool_calls\": [], \"invalid_tool_calls\": []}}]}, \"kwargs\": {\"tags\": []}}"
+         }
+        },
+        {
+         "key": "gen_ai.task.output",
+         "value": {
+          "stringValue": "{\"outputs\": {\"messages\": [{\"lc\": 1, \"type\": \"constructor\", \"id\": [\"langchain\", \"schema\", \"messages\", \"HumanMessage\"], \"kwargs\": {\"content\": \"What's the weather in Paris?\", \"type\": \"human\", \"id\": \"d0a8dae8-fdf1-490c-8146-0b4d1ff01f63\"}}, {\"lc\": 1, \"type\": \"constructor\", \"id\": [\"langchain\", \"schema\", \"messages\", \"AIMessage\"], \"kwargs\": {\"content\": \"\", \"additional_kwargs\": {\"refusal\": null}, \"response_metadata\": {\"token_usage\": {\"completion_tokens\": 20, \"prompt_tokens\": 100, \"total_tokens\": 120, \"completion_tokens_details\": null, \"prompt_tokens_details\": null}, \"model_provider\": \"openai\", \"model_name\": \"gpt-4o-mini\", \"system_fingerprint\": \"fp_fake\", \"id\": \"chatcmpl-fake1796212488861\", \"finish_reason\": \"tool_calls\", \"logprobs\": null, \"normalized_finish_reason\": \"tool_call\"}, \"type\": \"ai\", \"id\": \"lc_run--01a2369b-7a1b-7431-8595-499d31728049-0\", \"tool_calls\": [{\"name\": \"get_weather\", \"args\": {\"city\": \"Paris\"}, \"id\": \"call_fake_1\", \"type\": \"tool_call\"}], \"usage_metadata\": {\"input_tokens\": 100, \"output_tokens\": 20, \"total_tokens\": 120, \"input_token_details\": {}, \"output_token_details\": {}}, \"invalid_tool_calls\": []}}, {\"lc\": 1, \"type\": \"constructor\", \"id\": [\"langchain\", \"schema\", \"messages\", \"ToolMessage\"], \"kwargs\": {\"content\": \"Sunny, 21 C in Paris\", \"type\": \"tool\", \"name\": \"get_weather\", \"id\": \"2c12c632-9a45-40e6-a855-425ff458dec5\", \"tool_call_id\": \"call_fake_1\", \"status\": \"success\"}}, {\"lc\": 1, \"type\": \"constructor\", \"id\": [\"langchain\", \"schema\", \"messages\", \"AIMessage\"], \"kwargs\": {\"content\": \"It is sunny and 21 C in Paris.\", \"additional_kwargs\": {\"refusal\": null}, \"response_metadata\": {\"token_usage\": {\"completion_tokens\": 30, \"prompt_tokens\": 150, \"total_tokens\": 180, \"completion_tokens_details\": null, \"prompt_tokens_details\": null}, \"model_provider\": \"openai\", \"model_name\": \"gpt-4o-mini\", \"system_fingerprint\": \"fp_fake\", \"id\": \"chatcmpl-fake1796212488923\", \"finish_reason\": \"stop\", \"logprobs\": null, \"normalized_finish_reason\": \"stop\"}, \"type\": \"ai\", \"id\": \"lc_run--01a2369b-7acf-769a-b3c1-59025ce887db-0\", \"usage_metadata\": {\"input_tokens\": 150, \"output_tokens\": 30, \"total_tokens\": 180, \"input_token_details\": {}, \"output_token_details\": {}}, \"tool_calls\": [], \"invalid_tool_calls\": []}}]}, \"kwargs\": {\"tags\": []}}"
+         }
+        }
+       ],
+       "status": {},
+       "flags": 256
+      },
+      {
+       "traceId": "b8a52fa3006ca48dadecd5a3084007ad",
+       "spanId": "eb05c55b9b1263db",
+       "name": "invoke_agent LangGraph",
+       "kind": "SPAN_KIND_INTERNAL",
+       "startTimeUnixNano": "1796212488705818600",
+       "endTimeUnixNano": "1796212488934103900",
+       "attributes": [
+        {
+         "key": "gen_ai.provider.name",
+         "value": {
+          "stringValue": "langgraph"
+         }
+        },
+        {
+         "key": "gen_ai.operation.name",
+         "value": {
+          "stringValue": "invoke_agent"
+         }
+        },
+        {
+         "key": "gen_ai.agent.name",
+         "value": {
+          "stringValue": "LangGraph"
+         }
+        },
+        {
+         "key": "gen_ai.workflow.nodes",
+         "value": {
+          "arrayValue": {
+           "values": [
+            {
+             "stringValue": "model"
+            },
+            {
+             "stringValue": "tools"
+            }
+           ]
+          }
+         }
+        },
+        {
+         "key": "gen_ai.workflow.edges",
+         "value": {
+          "arrayValue": {
+           "values": [
+            {
+             "stringValue": "model -> tools"
+            },
+            {
+             "stringValue": "tools -> model"
+            }
+           ]
+          }
+         }
+        }
+       ],
+       "status": {},
+       "flags": 256
+      },
+      {
+       "traceId": "250643b5ee4f9fde80870519b69e161e",
+       "spanId": "6af43f1797dfaa33",
+       "parentSpanId": "ae597354f2b63646",
+       "name": "ChatOpenAI.chat",
+       "kind": "SPAN_KIND_CLIENT",
+       "startTimeUnixNano": "1796212488948149700",
+       "endTimeUnixNano": "1796212488958215700",
+       "attributes": [
+        {
+         "key": "traceloop.workflow.name",
+         "value": {
+          "stringValue": "LangGraph"
+         }
+        },
+        {
+         "key": "traceloop.entity.path",
+         "value": {
+          "stringValue": "model"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.ls_integration",
+         "value": {
+          "stringValue": "langchain_chat_model"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.langgraph_step",
+         "value": {
+          "intValue": "1"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.langgraph_node",
+         "value": {
+          "stringValue": "model"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.langgraph_triggers",
+         "value": {
+          "arrayValue": {
+           "values": [
+            {
+             "stringValue": "branch:to:model"
+            }
+           ]
+          }
+         }
+        },
+        {
+         "key": "traceloop.association.properties.langgraph_path",
+         "value": {
+          "arrayValue": {
+           "values": [
+            {
+             "stringValue": "__pregel_pull"
+            },
+            {
+             "stringValue": "model"
+            }
+           ]
+          }
+         }
+        },
+        {
+         "key": "traceloop.association.properties.langgraph_checkpoint_ns",
+         "value": {
+          "stringValue": "model:28c8dc57-3d4e-46be-a483-e269eea3099f"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.checkpoint_ns",
+         "value": {
+          "stringValue": "model:28c8dc57-3d4e-46be-a483-e269eea3099f"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.ls_provider",
+         "value": {
+          "stringValue": "openai"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.ls_model_name",
+         "value": {
+          "stringValue": "gpt-4o-mini"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.ls_model_type",
+         "value": {
+          "stringValue": "chat"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.lc_versions",
+         "value": {
+          "stringValue": "{\"langchain-core\": \"1.8.4\", \"langchain\": \"1.5.2\", \"langchain-openai\": \"1.8.5\"}"
+         }
+        },
+        {
+         "key": "gen_ai.provider.name",
+         "value": {
+          "stringValue": "openai"
+         }
+        },
+        {
+         "key": "gen_ai.operation.name",
+         "value": {
+          "stringValue": "chat"
+         }
+        },
+        {
+         "key": "gen_ai.tool.definitions",
+         "value": {
+          "stringValue": "[{\"name\": \"get_weather\", \"description\": \"Current weather for a city.\", \"parameters\": {\"properties\": {\"city\": {\"type\": \"string\"}}, \"required\": [\"city\"], \"type\": \"object\"}}]"
+         }
+        },
+        {
+         "key": "gen_ai.request.model",
+         "value": {
+          "stringValue": "gpt-4o-mini"
+         }
+        },
+        {
+         "key": "gen_ai.system_instructions",
+         "value": {
+          "stringValue": "[{\"type\": \"text\", \"content\": \"You answer weather questions.\"}]"
+         }
+        },
+        {
+         "key": "gen_ai.input.messages",
+         "value": {
+          "stringValue": "[{\"role\": \"user\", \"parts\": [{\"type\": \"text\", \"content\": \"Describe the weather in Paris in detail [cut-off]\"}]}]"
+         }
+        },
+        {
+         "key": "gen_ai.response.model",
+         "value": {
+          "stringValue": "gpt-4o-mini"
+         }
+        },
+        {
+         "key": "gen_ai.response.id",
+         "value": {
+          "stringValue": "chatcmpl-fake1796212488954"
+         }
+        },
+        {
+         "key": "gen_ai.usage.input_tokens",
+         "value": {
+          "intValue": "150"
+         }
+        },
+        {
+         "key": "gen_ai.usage.output_tokens",
+         "value": {
+          "intValue": "30"
+         }
+        },
+        {
+         "key": "gen_ai.usage.total_tokens",
+         "value": {
+          "intValue": "180"
+         }
+        },
+        {
+         "key": "gen_ai.output.messages",
+         "value": {
+          "stringValue": "[{\"role\": \"assistant\", \"parts\": [{\"type\": \"text\", \"content\": \"It is sunny and 21 C in Paris.\"}], \"finish_reason\": \"length\"}]"
+         }
+        },
+        {
+         "key": "gen_ai.response.finish_reasons",
+         "value": {
+          "arrayValue": {
+           "values": [
+            {
+             "stringValue": "length"
+            }
+           ]
+          }
+         }
+        }
+       ],
+       "status": {},
+       "flags": 256
+      },
+      {
+       "traceId": "250643b5ee4f9fde80870519b69e161e",
+       "spanId": "ae597354f2b63646",
+       "parentSpanId": "3a39c22b40853c33",
+       "name": "execute_task model",
+       "kind": "SPAN_KIND_INTERNAL",
+       "startTimeUnixNano": "1796212488939868900",
+       "endTimeUnixNano": "1796212488959255700",
+       "attributes": [
+        {
+         "key": "traceloop.workflow.name",
+         "value": {
+          "stringValue": "LangGraph"
+         }
+        },
+        {
+         "key": "traceloop.entity.path",
+         "value": {
+          "stringValue": ""
+         }
+        },
+        {
+         "key": "traceloop.association.properties.ls_integration",
+         "value": {
+          "stringValue": "langchain_create_agent"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.langgraph_step",
+         "value": {
+          "intValue": "1"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.langgraph_node",
+         "value": {
+          "stringValue": "model"
+         }
+        },
+        {
+         "key": "traceloop.association.properties.langgraph_triggers",
+         "value": {
+          "arrayValue": {
+           "values": [
+            {
+             "stringValue": "branch:to:model"
+            }
+           ]
+          }
+         }
+        },
+        {
+         "key": "traceloop.association.properties.langgraph_path",
+         "value": {
+          "arrayValue": {
+           "values": [
+            {
+             "stringValue": "__pregel_pull"
+            },
+            {
+             "stringValue": "model"
+            }
+           ]
+          }
+         }
+        },
+        {
+         "key": "traceloop.association.properties.langgraph_checkpoint_ns",
+         "value": {
+          "stringValue": "model:28c8dc57-3d4e-46be-a483-e269eea3099f"
+         }
+        },
+        {
+         "key": "traceloop.span.kind",
+         "value": {
+          "stringValue": "task"
+         }
+        },
+        {
+         "key": "traceloop.entity.name",
+         "value": {
+          "stringValue": "model"
+         }
+        },
+        {
+         "key": "gen_ai.provider.name",
+         "value": {
+          "stringValue": "langgraph"
+         }
+        },
+        {
+         "key": "gen_ai.operation.name",
+         "value": {
+          "stringValue": "execute_task"
+         }
+        },
+        {
+         "key": "gen_ai.task.name",
+         "value": {
+          "stringValue": "model"
+         }
+        },
+        {
+         "key": "gen_ai.task.id",
+         "value": {
+          "stringValue": "01a2369b-7aeb-73f7-968d-89d287aa46e9"
+         }
+        },
+        {
+         "key": "gen_ai.task.parent.id",
+         "value": {
+          "stringValue": "01a2369b-7ae8-7111-8310-0fb94783a524"
+         }
+        },
+        {
+         "key": "traceloop.entity.input",
+         "value": {
+          "stringValue": "{\"inputs\": {\"messages\": [{\"lc\": 1, \"type\": \"constructor\", \"id\": [\"langchain\", \"schema\", \"messages\", \"HumanMessage\"], \"kwargs\": {\"content\": \"Describe the weather in Paris in detail [cut-off]\", \"type\": \"human\", \"id\": \"68548366-5e1a-4466-9918-635e9c7e9535\"}}]}, \"tags\": [\"graph:step:1\"], \"metadata\": {\"ls_integration\": \"langchain_create_agent\", \"langgraph_step\": 1, \"langgraph_node\": \"model\", \"langgraph_triggers\": [\"branch:to:model\"], \"langgraph_path\": [\"__pregel_pull\", \"model\"], \"langgraph_checkpoint_ns\": \"model:28c8dc57-3d4e-46be-a483-e269eea3099f\"}, \"kwargs\": {\"name\": \"model\"}}"
+         }
+        },
+        {
+         "key": "gen_ai.task.input",
+         "value": {
+          "stringValue": "{\"inputs\": {\"messages\": [{\"lc\": 1, \"type\": \"constructor\", \"id\": [\"langchain\", \"schema\", \"messages\", \"HumanMessage\"], \"kwargs\": {\"content\": \"Describe the weather in Paris in detail [cut-off]\", \"type\": \"human\", \"id\": \"68548366-5e1a-4466-9918-635e9c7e9535\"}}]}, \"tags\": [\"graph:step:1\"], \"metadata\": {\"ls_integration\": \"langchain_create_agent\", \"langgraph_step\": 1, \"langgraph_node\": \"model\", \"langgraph_triggers\": [\"branch:to:model\"], \"langgraph_path\": [\"__pregel_pull\", \"model\"], \"langgraph_checkpoint_ns\": \"model:28c8dc57-3d4e-46be-a483-e269eea3099f\"}, \"kwargs\": {\"name\": \"model\"}}"
+         }
+        },
+        {
+         "key": "gen_ai.task.status",
+         "value": {
+          "stringValue": "success"
+         }
+        },
+        {
+         "key": "traceloop.entity.output",
+         "value": {
+          "stringValue": "{\"outputs\": [{\"graph\": null, \"update\": {\"messages\": [{\"lc\": 1, \"type\": \"constructor\", \"id\": [\"langchain\", \"schema\", \"messages\", \"AIMessage\"], \"kwargs\": {\"content\": \"It is sunny and 21 C in Paris.\", \"additional_kwargs\": {\"refusal\": null}, \"response_metadata\": {\"token_usage\": {\"completion_tokens\": 30, \"prompt_tokens\": 150, \"total_tokens\": 180, \"completion_tokens_details\": null, \"prompt_tokens_details\": null}, \"model_provider\": \"openai\", \"model_name\": \"gpt-4o-mini\", \"system_fingerprint\": \"fp_fake\", \"id\": \"chatcmpl-fake1796212488954\", \"finish_reason\": \"length\", \"logprobs\": null, \"normalized_finish_reason\": \"length\"}, \"type\": \"ai\", \"id\": \"lc_run--01a2369b-7af3-771a-b4bc-b083c2802131-0\", \"usage_metadata\": {\"input_tokens\": 150, \"output_tokens\": 30, \"total_tokens\": 180, \"input_token_details\": {}, \"output_token_details\": {}}, \"tool_calls\": [], \"invalid_tool_calls\": []}}]}, \"resume\": null, \"goto\": []}], \"kwargs\": {\"tags\": [\"graph:step:1\"]}}"
+         }
+        },
+        {
+         "key": "gen_ai.task.output",
+         "value": {
+          "stringValue": "{\"outputs\": [{\"graph\": null, \"update\": {\"messages\": [{\"lc\": 1, \"type\": \"constructor\", \"id\": [\"langchain\", \"schema\", \"messages\", \"AIMessage\"], \"kwargs\": {\"content\": \"It is sunny and 21 C in Paris.\", \"additional_kwargs\": {\"refusal\": null}, \"response_metadata\": {\"token_usage\": {\"completion_tokens\": 30, \"prompt_tokens\": 150, \"total_tokens\": 180, \"completion_tokens_details\": null, \"prompt_tokens_details\": null}, \"model_provider\": \"openai\", \"model_name\": \"gpt-4o-mini\", \"system_fingerprint\": \"fp_fake\", \"id\": \"chatcmpl-fake1796212488954\", \"finish_reason\": \"length\", \"logprobs\": null, \"normalized_finish_reason\": \"length\"}, \"type\": \"ai\", \"id\": \"lc_run--01a2369b-7af3-771a-b4bc-b083c2802131-0\", \"usage_metadata\": {\"input_tokens\": 150, \"output_tokens\": 30, \"total_tokens\": 180, \"input_token_details\": {}, \"output_token_details\": {}}, \"tool_calls\": [], \"invalid_tool_calls\": []}}]}, \"resume\": null, \"goto\": []}], \"kwargs\": {\"tags\": [\"graph:step:1\"]}}"
+         }
+        }
+       ],
+       "status": {},
+       "flags": 256
+      },
+      {
+       "traceId": "250643b5ee4f9fde80870519b69e161e",
+       "spanId": "3a39c22b40853c33",
+       "parentSpanId": "abc21d9cb0730f03",
+       "name": "LangGraph.workflow",
+       "kind": "SPAN_KIND_INTERNAL",
+       "startTimeUnixNano": "1796212488936978400",
+       "endTimeUnixNano": "1796212488960328600",
+       "attributes": [
+        {
+         "key": "traceloop.workflow.name",
+         "value": {
+          "stringValue": "LangGraph"
+         }
+        },
+        {
+         "key": "traceloop.entity.path",
+         "value": {
+          "stringValue": ""
+         }
+        },
+        {
+         "key": "traceloop.association.properties.ls_integration",
+         "value": {
+          "stringValue": "langchain_create_agent"
+         }
+        },
+        {
+         "key": "traceloop.span.kind",
+         "value": {
+          "stringValue": "workflow"
+         }
+        },
+        {
+         "key": "traceloop.entity.name",
+         "value": {
+          "stringValue": "LangGraph"
+         }
+        },
+        {
+         "key": "gen_ai.provider.name",
+         "value": {
+          "stringValue": "langgraph"
+         }
+        },
+        {
+         "key": "gen_ai.operation.name",
+         "value": {
+          "stringValue": "invoke_agent"
+         }
+        },
+        {
+         "key": "gen_ai.agent.name",
+         "value": {
+          "stringValue": "LangGraph"
+         }
+        },
+        {
+         "key": "gen_ai.agent.id",
+         "value": {
+          "stringValue": "01a2369b-7ae8-7111-8310-0fb94783a524"
+         }
+        },
+        {
+         "key": "traceloop.entity.input",
+         "value": {
+          "stringValue": "{\"inputs\": {\"messages\": [{\"role\": \"user\", \"content\": \"Describe the weather in Paris in detail [cut-off]\"}]}, \"tags\": [], \"metadata\": {\"ls_integration\": \"langchain_create_agent\"}, \"kwargs\": {\"name\": \"LangGraph\"}}"
+         }
+        },
+        {
+         "key": "gen_ai.task.input",
+         "value": {
+          "stringValue": "{\"inputs\": {\"messages\": [{\"role\": \"user\", \"content\": \"Describe the weather in Paris in detail [cut-off]\"}]}, \"tags\": [], \"metadata\": {\"ls_integration\": \"langchain_create_agent\"}, \"kwargs\": {\"name\": \"LangGraph\"}}"
+         }
+        },
+        {
+         "key": "gen_ai.task.status",
+         "value": {
+          "stringValue": "success"
+         }
+        },
+        {
+         "key": "traceloop.entity.output",
+         "value": {
+          "stringValue": "{\"outputs\": {\"messages\": [{\"lc\": 1, \"type\": \"constructor\", \"id\": [\"langchain\", \"schema\", \"messages\", \"HumanMessage\"], \"kwargs\": {\"content\": \"Describe the weather in Paris in detail [cut-off]\", \"type\": \"human\", \"id\": \"68548366-5e1a-4466-9918-635e9c7e9535\"}}, {\"lc\": 1, \"type\": \"constructor\", \"id\": [\"langchain\", \"schema\", \"messages\", \"AIMessage\"], \"kwargs\": {\"content\": \"It is sunny and 21 C in Paris.\", \"additional_kwargs\": {\"refusal\": null}, \"response_metadata\": {\"token_usage\": {\"completion_tokens\": 30, \"prompt_tokens\": 150, \"total_tokens\": 180, \"completion_tokens_details\": null, \"prompt_tokens_details\": null}, \"model_provider\": \"openai\", \"model_name\": \"gpt-4o-mini\", \"system_fingerprint\": \"fp_fake\", \"id\": \"chatcmpl-fake1796212488954\", \"finish_reason\": \"length\", \"logprobs\": null, \"normalized_finish_reason\": \"length\"}, \"type\": \"ai\", \"id\": \"lc_run--01a2369b-7af3-771a-b4bc-b083c2802131-0\", \"usage_metadata\": {\"input_tokens\": 150, \"output_tokens\": 30, \"total_tokens\": 180, \"input_token_details\": {}, \"output_token_details\": {}}, \"tool_calls\": [], \"invalid_tool_calls\": []}}]}, \"kwargs\": {\"tags\": []}}"
+         }
+        },
+        {
+         "key": "gen_ai.task.output",
+         "value": {
+          "stringValue": "{\"outputs\": {\"messages\": [{\"lc\": 1, \"type\": \"constructor\", \"id\": [\"langchain\", \"schema\", \"messages\", \"HumanMessage\"], \"kwargs\": {\"content\": \"Describe the weather in Paris in detail [cut-off]\", \"type\": \"human\", \"id\": \"68548366-5e1a-4466-9918-635e9c7e9535\"}}, {\"lc\": 1, \"type\": \"constructor\", \"id\": [\"langchain\", \"schema\", \"messages\", \"AIMessage\"], \"kwargs\": {\"content\": \"It is sunny and 21 C in Paris.\", \"additional_kwargs\": {\"refusal\": null}, \"response_metadata\": {\"token_usage\": {\"completion_tokens\": 30, \"prompt_tokens\": 150, \"total_tokens\": 180, \"completion_tokens_details\": null, \"prompt_tokens_details\": null}, \"model_provider\": \"openai\", \"model_name\": \"gpt-4o-mini\", \"system_fingerprint\": \"fp_fake\", \"id\": \"chatcmpl-fake1796212488954\", \"finish_reason\": \"length\", \"logprobs\": null, \"normalized_finish_reason\": \"length\"}, \"type\": \"ai\", \"id\": \"lc_run--01a2369b-7af3-771a-b4bc-b083c2802131-0\", \"usage_metadata\": {\"input_tokens\": 150, \"output_tokens\": 30, \"total_tokens\": 180, \"input_token_details\": {}, \"output_token_details\": {}}, \"tool_calls\": [], \"invalid_tool_calls\": []}}]}, \"kwargs\": {\"tags\": []}}"
+         }
+        }
+       ],
+       "status": {},
+       "flags": 256
+      },
+      {
+       "traceId": "250643b5ee4f9fde80870519b69e161e",
+       "spanId": "abc21d9cb0730f03",
+       "name": "invoke_agent LangGraph",
+       "kind": "SPAN_KIND_INTERNAL",
+       "startTimeUnixNano": "1796212488934312300",
+       "endTimeUnixNano": "1796212488960430300",
+       "attributes": [
+        {
+         "key": "gen_ai.provider.name",
+         "value": {
+          "stringValue": "langgraph"
+         }
+        },
+        {
+         "key": "gen_ai.operation.name",
+         "value": {
+          "stringValue": "invoke_agent"
+         }
+        },
+        {
+         "key": "gen_ai.agent.name",
+         "value": {
+          "stringValue": "LangGraph"
+         }
+        },
+        {
+         "key": "gen_ai.workflow.nodes",
+         "value": {
+          "arrayValue": {
+           "values": [
+            {
+             "stringValue": "model"
+            },
+            {
+             "stringValue": "tools"
+            }
+           ]
+          }
+         }
+        },
+        {
+         "key": "gen_ai.workflow.edges",
+         "value": {
+          "arrayValue": {
+           "values": [
+            {
+             "stringValue": "model -> tools"
+            },
+            {
+             "stringValue": "tools -> model"
+            }
+           ]
+          }
+         }
+        }
+       ],
+       "status": {},
+       "flags": 256
+      }
+     ]
+    },
+    {
+     "scope": {
+      "name": "openinference.instrumentation.openai_agents",
+      "version": "2.8.5"
+     },
+     "spans": [
+      {
+       "traceId": "ed915977b541f8a4762f1273f3e22bd7",
+       "spanId": "075cdf76f2dc7c40",
+       "parentSpanId": "98a5e0d4dc019961",
+       "name": "response",
+       "kind": "SPAN_KIND_INTERNAL",
+       "startTimeUnixNano": "1796212493913383936",
+       "endTimeUnixNano": "1796212494850312960",
+       "attributes": [
+        {
+         "key": "llm.system",
+         "value": {
+          "stringValue": "openai"
+         }
+        },
+        {
+         "key": "output.mime_type",
+         "value": {
+          "stringValue": "application/json"
+         }
+        },
+        {
+         "key": "output.value",
+         "value": {
+          "stringValue": "{\"id\":\"resp_fake1796212494\",\"access_programs\":null,\"created_at\":1796212494.0,\"error\":null,\"incomplete_details\":null,\"instructions\":\"You answer weather questions.\",\"metadata\":{},\"model\":\"gpt-4o-mini\",\"object\":\"response\",\"output\":[{\"arguments\":\"{\\\"city\\\": \\\"Paris\\\"}\",\"call_id\":\"call_fake_1\",\"name\":\"get_weather_sdk\",\"type\":\"function_call\",\"id\":\"fc_fake_1\",\"async_\":null,\"caller\":null,\"namespace\":null,\"status\":\"completed\"}],\"parallel_tool_calls\":true,\"temperature\":1.0,\"tool_choice\":\"auto\",\"tools\":[{\"name\":\"get_weather_sdk\",\"parameters\":{\"properties\":{\"city\":{\"title\":\"City\",\"type\":\"string\"}},\"required\":[\"city\"],\"title\":\"get_weather_sdk_args\",\"type\":\"object\",\"additionalProperties\":false},\"strict\":true,\"type\":\"function\",\"allowed_callers\":null,\"async_\":null,\"defer_loading\":null,\"description\":\"Current weather for a city.\",\"output_schema\":null}],\"top_p\":1.0,\"background\":null,\"completed_at\":null,\"conversation\":null,\"image\":null,\"input_transformations\":null,\"max_output_tokens\":null,\"max_tool_calls\":null,\"moderation\":null,\"previous_response_id\":null,\"prompt\":null,\"prompt_cache_diagnostics\":null,\"prompt_cache_key\":null,\"prompt_cache_options\":null,\"prompt_cache_retention\":null,\"reasoning\":null,\"safety_identifier\":null,\"service_tier\":null,\"status\":\"completed\",\"text\":{\"format\":{\"type\":\"text\"},\"verbosity\":null},\"tool_usage\":null,\"top_logprobs\":null,\"truncation\":\"disabled\",\"usage\":{\"input_tokens\":100,\"input_tokens_details\":{\"cache_write_tokens\":null,\"cached_tokens\":0,\"cache_write_tokens_details\":null},\"output_tokens\":20,\"output_tokens_details\":{\"reasoning_tokens\":0},\"total_tokens\":120},\"user\":null}"
+         }
+        },
+        {
+         "key": "llm.tools.0.tool.json_schema",
+         "value": {
+          "stringValue": "{\"type\": \"function\", \"function\": {\"name\": \"get_weather_sdk\", \"description\": \"Current weather for a city.\", \"parameters\": {\"properties\": {\"city\": {\"title\": \"City\", \"type\": \"string\"}}, \"required\": [\"city\"], \"title\": \"get_weather_sdk_args\", \"type\": \"object\", \"additionalProperties\": false}, \"strict\": true}}"
+         }
+        },
+        {
+         "key": "llm.token_count.completion",
+         "value": {
+          "intValue": "20"
+         }
+        },
+        {
+         "key": "llm.token_count.prompt",
+         "value": {
+          "intValue": "100"
+         }
+        },
+        {
+         "key": "llm.token_count.total",
+         "value": {
+          "intValue": "120"
+         }
+        },
+        {
+         "key": "llm.token_count.prompt_details.cache_read",
+         "value": {
+          "intValue": "0"
+         }
+        },
+        {
+         "key": "llm.token_count.completion_details.reasoning",
+         "value": {
+          "intValue": "0"
+         }
+        },
+        {
+         "key": "llm.output_messages.0.message.role",
+         "value": {
+          "stringValue": "assistant"
+         }
+        },
+        {
+         "key": "llm.output_messages.0.message.tool_calls.0.tool_call.id",
+         "value": {
+          "stringValue": "call_fake_1"
+         }
+        },
+        {
+         "key": "llm.output_messages.0.message.tool_calls.0.tool_call.function.name",
+         "value": {
+          "stringValue": "get_weather_sdk"
+         }
+        },
+        {
+         "key": "llm.output_messages.0.message.tool_calls.0.tool_call.function.arguments",
+         "value": {
+          "stringValue": "{\"city\": \"Paris\"}"
+         }
+        },
+        {
+         "key": "llm.input_messages.0.message.role",
+         "value": {
+          "stringValue": "system"
+         }
+        },
+        {
+         "key": "llm.input_messages.0.message.content",
+         "value": {
+          "stringValue": "You answer weather questions."
+         }
+        },
+        {
+         "key": "llm.model_name",
+         "value": {
+          "stringValue": "gpt-4o-mini"
+         }
+        },
+        {
+         "key": "llm.finish_reason",
+         "value": {
+          "stringValue": "stop"
+         }
+        },
+        {
+         "key": "llm.invocation_parameters",
+         "value": {
+          "stringValue": "{\"id\": \"resp_fake1796212494\", \"created_at\": 1796212494.0, \"instructions\": \"You answer weather questions.\", \"metadata\": {}, \"model\": \"gpt-4o-mini\", \"parallel_tool_calls\": true, \"temperature\": 1.0, \"tool_choice\": \"auto\", \"top_p\": 1.0, \"text\": {\"format\": {\"type\": \"text\"}}, \"truncation\": \"disabled\"}"
+         }
+        },
+        {
+         "key": "input.mime_type",
+         "value": {
+          "stringValue": "application/json"
+         }
+        },
+        {
+         "key": "input.value",
+         "value": {
+          "stringValue": "[{\"content\": \"What's the weather in Paris?\", \"role\": \"user\"}]"
+         }
+        },
+        {
+         "key": "llm.input_messages.1.message.role",
+         "value": {
+          "stringValue": "user"
+         }
+        },
+        {
+         "key": "llm.input_messages.1.message.content",
+         "value": {
+          "stringValue": "What's the weather in Paris?"
+         }
+        },
+        {
+         "key": "openinference.span.kind",
+         "value": {
+          "stringValue": "LLM"
+         }
+        }
+       ],
+       "status": {
+        "code": "STATUS_CODE_OK"
+       },
+       "flags": 256
+      },
+      {
+       "traceId": "ed915977b541f8a4762f1273f3e22bd7",
+       "spanId": "f81a3b0598b31d22",
+       "parentSpanId": "98a5e0d4dc019961",
+       "name": "get_weather_sdk",
+       "kind": "SPAN_KIND_INTERNAL",
+       "startTimeUnixNano": "1796212494855760128",
+       "endTimeUnixNano": "1796212494858592000",
+       "attributes": [
+        {
+         "key": "tool.name",
+         "value": {
+          "stringValue": "get_weather_sdk"
+         }
+        },
+        {
+         "key": "input.value",
+         "value": {
+          "stringValue": "{\"city\": \"Paris\"}"
+         }
+        },
+        {
+         "key": "input.mime_type",
+         "value": {
+          "stringValue": "application/json"
+         }
+        },
+        {
+         "key": "output.value",
+         "value": {
+          "stringValue": "An error occurred while running the tool."
+         }
+        },
+        {
+         "key": "tool.description",
+         "value": {
+          "stringValue": "Current weather for a city."
+         }
+        },
+        {
+         "key": "tool.parameters",
+         "value": {
+          "stringValue": "{\"properties\": {\"city\": {\"title\": \"City\", \"type\": \"string\"}}, \"required\": [\"city\"], \"title\": \"get_weather_sdk_args\", \"type\": \"object\", \"additionalProperties\": false}"
+         }
+        },
+        {
+         "key": "openinference.span.kind",
+         "value": {
+          "stringValue": "TOOL"
+         }
+        }
+       ],
+       "status": {
+        "message": "Error running tool (non-fatal): {'tool_name': 'get_weather_sdk', 'error': 'Tool execution failed. Error details are redacted.'}",
+        "code": "STATUS_CODE_ERROR"
+       },
+       "flags": 256
+      },
+      {
+       "traceId": "ed915977b541f8a4762f1273f3e22bd7",
+       "spanId": "98a5e0d4dc019961",
+       "parentSpanId": "1019f708b02b860b",
+       "name": "turn",
+       "kind": "SPAN_KIND_INTERNAL",
+       "startTimeUnixNano": "1796212493911228928",
+       "endTimeUnixNano": "1796212494859552000",
+       "attributes": [
+        {
+         "key": "openinference.span.kind",
+         "value": {
+          "stringValue": "CHAIN"
+         }
+        }
+       ],
+       "status": {
+        "code": "STATUS_CODE_OK"
+       },
+       "flags": 256
+      },
+      {
+       "traceId": "ed915977b541f8a4762f1273f3e22bd7",
+       "spanId": "7bc01d1481b51d9b",
+       "parentSpanId": "729f9728293afeda",
+       "name": "response",
+       "kind": "SPAN_KIND_INTERNAL",
+       "startTimeUnixNano": "1796212494861421056",
+       "endTimeUnixNano": "1796212494876030976",
+       "attributes": [
+        {
+         "key": "llm.system",
+         "value": {
+          "stringValue": "openai"
+         }
+        },
+        {
+         "key": "output.mime_type",
+         "value": {
+          "stringValue": "application/json"
+         }
+        },
+        {
+         "key": "output.value",
+         "value": {
+          "stringValue": "{\"id\":\"resp_fake1796212494\",\"access_programs\":null,\"created_at\":1796212494.0,\"error\":null,\"incomplete_details\":null,\"instructions\":\"You answer weather questions.\",\"metadata\":{},\"model\":\"gpt-4o-mini\",\"object\":\"response\",\"output\":[{\"id\":\"msg_fake_1\",\"content\":[{\"annotations\":[],\"text\":\"It is sunny and 21 C in Paris.\",\"type\":\"output_text\",\"logprobs\":null}],\"role\":\"assistant\",\"status\":\"completed\",\"type\":\"message\",\"phase\":null}],\"parallel_tool_calls\":true,\"temperature\":1.0,\"tool_choice\":\"auto\",\"tools\":[{\"name\":\"get_weather_sdk\",\"parameters\":{\"properties\":{\"city\":{\"title\":\"City\",\"type\":\"string\"}},\"required\":[\"city\"],\"title\":\"get_weather_sdk_args\",\"type\":\"object\",\"additionalProperties\":false},\"strict\":true,\"type\":\"function\",\"allowed_callers\":null,\"async_\":null,\"defer_loading\":null,\"description\":\"Current weather for a city.\",\"output_schema\":null}],\"top_p\":1.0,\"background\":null,\"completed_at\":null,\"conversation\":null,\"image\":null,\"input_transformations\":null,\"max_output_tokens\":null,\"max_tool_calls\":null,\"moderation\":null,\"previous_response_id\":null,\"prompt\":null,\"prompt_cache_diagnostics\":null,\"prompt_cache_key\":null,\"prompt_cache_options\":null,\"prompt_cache_retention\":null,\"reasoning\":null,\"safety_identifier\":null,\"service_tier\":null,\"status\":\"completed\",\"text\":{\"format\":{\"type\":\"text\"},\"verbosity\":null},\"tool_usage\":null,\"top_logprobs\":null,\"truncation\":\"disabled\",\"usage\":{\"input_tokens\":150,\"input_tokens_details\":{\"cache_write_tokens\":null,\"cached_tokens\":0,\"cache_write_tokens_details\":null},\"output_tokens\":30,\"output_tokens_details\":{\"reasoning_tokens\":0},\"total_tokens\":180},\"user\":null}"
+         }
+        },
+        {
+         "key": "llm.tools.0.tool.json_schema",
+         "value": {
+          "stringValue": "{\"type\": \"function\", \"function\": {\"name\": \"get_weather_sdk\", \"description\": \"Current weather for a city.\", \"parameters\": {\"properties\": {\"city\": {\"title\": \"City\", \"type\": \"string\"}}, \"required\": [\"city\"], \"title\": \"get_weather_sdk_args\", \"type\": \"object\", \"additionalProperties\": false}, \"strict\": true}}"
+         }
+        },
+        {
+         "key": "llm.token_count.completion",
+         "value": {
+          "intValue": "30"
+         }
+        },
+        {
+         "key": "llm.token_count.prompt",
+         "value": {
+          "intValue": "150"
+         }
+        },
+        {
+         "key": "llm.token_count.total",
+         "value": {
+          "intValue": "180"
+         }
+        },
+        {
+         "key": "llm.token_count.prompt_details.cache_read",
+         "value": {
+          "intValue": "0"
+         }
+        },
+        {
+         "key": "llm.token_count.completion_details.reasoning",
+         "value": {
+          "intValue": "0"
+         }
+        },
+        {
+         "key": "llm.output_messages.0.message.role",
+         "value": {
+          "stringValue": "assistant"
+         }
+        },
+        {
+         "key": "llm.output_messages.0.message.contents.0.message_content.type",
+         "value": {
+          "stringValue": "text"
+         }
+        },
+        {
+         "key": "llm.output_messages.0.message.contents.0.message_content.text",
+         "value": {
+          "stringValue": "It is sunny and 21 C in Paris."
+         }
+        },
+        {
+         "key": "llm.output_messages.0.message.content",
+         "value": {
+          "stringValue": "It is sunny and 21 C in Paris."
+         }
+        },
+        {
+         "key": "llm.input_messages.0.message.role",
+         "value": {
+          "stringValue": "system"
+         }
+        },
+        {
+         "key": "llm.input_messages.0.message.content",
+         "value": {
+          "stringValue": "You answer weather questions."
+         }
+        },
+        {
+         "key": "llm.model_name",
+         "value": {
+          "stringValue": "gpt-4o-mini"
+         }
+        },
+        {
+         "key": "llm.finish_reason",
+         "value": {
+          "stringValue": "stop"
+         }
+        },
+        {
+         "key": "llm.invocation_parameters",
+         "value": {
+          "stringValue": "{\"id\": \"resp_fake1796212494\", \"created_at\": 1796212494.0, \"instructions\": \"You answer weather questions.\", \"metadata\": {}, \"model\": \"gpt-4o-mini\", \"parallel_tool_calls\": true, \"temperature\": 1.0, \"tool_choice\": \"auto\", \"top_p\": 1.0, \"text\": {\"format\": {\"type\": \"text\"}}, \"truncation\": \"disabled\"}"
+         }
+        },
+        {
+         "key": "input.mime_type",
+         "value": {
+          "stringValue": "application/json"
+         }
+        },
+        {
+         "key": "input.value",
+         "value": {
+          "stringValue": "[{\"content\": \"What's the weather in Paris?\", \"role\": \"user\"}, {\"arguments\": \"{\\\"city\\\": \\\"Paris\\\"}\", \"call_id\": \"call_fake_1\", \"name\": \"get_weather_sdk\", \"type\": \"function_call\", \"id\": \"fc_fake_1\", \"status\": \"completed\"}, {\"call_id\": \"call_fake_1\", \"output\": \"An error occurred while running the tool.\", \"type\": \"function_call_output\"}]"
+         }
+        },
+        {
+         "key": "llm.input_messages.1.message.role",
+         "value": {
+          "stringValue": "user"
+         }
+        },
+        {
+         "key": "llm.input_messages.1.message.content",
+         "value": {
+          "stringValue": "What's the weather in Paris?"
+         }
+        },
+        {
+         "key": "llm.input_messages.2.message.role",
+         "value": {
+          "stringValue": "assistant"
+         }
+        },
+        {
+         "key": "llm.input_messages.2.message.tool_calls.0.tool_call.id",
+         "value": {
+          "stringValue": "call_fake_1"
+         }
+        },
+        {
+         "key": "llm.input_messages.2.message.tool_calls.0.tool_call.function.name",
+         "value": {
+          "stringValue": "get_weather_sdk"
+         }
+        },
+        {
+         "key": "llm.input_messages.2.message.tool_calls.0.tool_call.function.arguments",
+         "value": {
+          "stringValue": "{\"city\": \"Paris\"}"
+         }
+        },
+        {
+         "key": "llm.input_messages.3.message.role",
+         "value": {
+          "stringValue": "tool"
+         }
+        },
+        {
+         "key": "llm.input_messages.3.message.tool_call_id",
+         "value": {
+          "stringValue": "call_fake_1"
+         }
+        },
+        {
+         "key": "llm.input_messages.3.message.content",
+         "value": {
+          "stringValue": "An error occurred while running the tool."
+         }
+        },
+        {
+         "key": "openinference.span.kind",
+         "value": {
+          "stringValue": "LLM"
+         }
+        }
+       ],
+       "status": {
+        "code": "STATUS_CODE_OK"
+       },
+       "flags": 256
+      },
+      {
+       "traceId": "ed915977b541f8a4762f1273f3e22bd7",
+       "spanId": "729f9728293afeda",
+       "parentSpanId": "1019f708b02b860b",
+       "name": "turn",
+       "kind": "SPAN_KIND_INTERNAL",
+       "startTimeUnixNano": "1796212494859962880",
+       "endTimeUnixNano": "1796212494878397952",
+       "attributes": [
+        {
+         "key": "openinference.span.kind",
+         "value": {
+          "stringValue": "CHAIN"
+         }
+        }
+       ],
+       "status": {
+        "code": "STATUS_CODE_OK"
+       },
+       "flags": 256
+      },
+      {
+       "traceId": "ed915977b541f8a4762f1273f3e22bd7",
+       "spanId": "1019f708b02b860b",
+       "parentSpanId": "8a71ba6a2e9cd5fa",
+       "name": "weather-agent",
+       "kind": "SPAN_KIND_INTERNAL",
+       "startTimeUnixNano": "1796212493910695936",
+       "endTimeUnixNano": "1796212494878977024",
+       "attributes": [
+        {
+         "key": "graph.node.id",
+         "value": {
+          "stringValue": "weather-agent"
+         }
+        },
+        {
+         "key": "agent.name",
+         "value": {
+          "stringValue": "weather-agent"
+         }
+        },
+        {
+         "key": "openinference.span.kind",
+         "value": {
+          "stringValue": "AGENT"
+         }
+        }
+       ],
+       "status": {
+        "code": "STATUS_CODE_OK"
+       },
+       "flags": 256
+      },
+      {
+       "traceId": "ed915977b541f8a4762f1273f3e22bd7",
+       "spanId": "8a71ba6a2e9cd5fa",
+       "parentSpanId": "31b3f133f89b93b5",
+       "name": "Agent workflow",
+       "kind": "SPAN_KIND_INTERNAL",
+       "startTimeUnixNano": "1796212493909218048",
+       "endTimeUnixNano": "1796212494879595008",
+       "attributes": [
+        {
+         "key": "openinference.span.kind",
+         "value": {
+          "stringValue": "CHAIN"
+         }
+        }
+       ],
+       "status": {
+        "code": "STATUS_CODE_OK"
+       },
+       "flags": 256
+      },
+      {
+       "traceId": "ed915977b541f8a4762f1273f3e22bd7",
+       "spanId": "31b3f133f89b93b5",
+       "name": "Agent workflow",
+       "kind": "SPAN_KIND_INTERNAL",
+       "startTimeUnixNano": "1796212493908919900",
+       "endTimeUnixNano": "1796212494879774600",
+       "attributes": [
+        {
+         "key": "openinference.span.kind",
+         "value": {
+          "stringValue": "AGENT"
+         }
+        }
+       ],
+       "status": {
+        "code": "STATUS_CODE_OK"
+       },
+       "flags": 256
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
