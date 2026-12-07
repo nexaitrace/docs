@@ -4,6 +4,16 @@ Two small tools from NexAITrace. They run in the browser at [nexaitrace.com/tool
 and, with the files in this folder, from the command line or inside your own scripts and AI coding agents. Node 16+,
 no packages to install, nothing is sent anywhere.
 
+## In your coding agent (MCP server)
+
+Both tools are also an MCP server that Claude Code, Cursor, VS Code, Windsurf and Claude Desktop can call:
+
+```bash
+claude mcp add nexaitrace-tools -- npx -y @nexaitrace/agent-tools
+```
+
+Set-up for other agents: [github.com/nexaitrace/agent-tools](https://github.com/nexaitrace/agent-tools).
+
 ## Tool schema converter
 
 Converts a tool (function-calling) definition between **OpenAI** (Chat Completions and Responses), **Anthropic
