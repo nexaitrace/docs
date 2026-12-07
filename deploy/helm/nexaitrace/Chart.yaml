@@ -1,0 +1,12 @@
+apiVersion: v2
+name: nexaitrace
+description: Self-hosted monitoring for AI agents and LLM apps (one container; bring your own PostgreSQL 14+)
+type: application
+version: 0.1.2
+appVersion: "0.2.5"
+home: https://nexaitrace.com
+sources:
+  - https://nexaitrace.com/docs/deploy
+maintainers:
+  - name: NexSevai Technologies
+    email: hello@nexsevai.com

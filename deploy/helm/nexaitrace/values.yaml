@@ -1,0 +1,68 @@
+# NexAITrace on Kubernetes. Settings: https://nexaitrace.com/docs/deploy
+#
+# Before installing, create a Secret with at least NEXAITRACE_SECRET_KEY and DATABASE_URL (your managed PostgreSQL):
+#   kubectl create secret generic nexaitrace \
+#     --from-literal=NEXAITRACE_SECRET_KEY="$(python -c 'import secrets; print(secrets.token_urlsafe(48))')" \
+#     --from-literal=DATABASE_URL='postgresql://user:password@host:5432/nexaitrace?sslmode=require'
+# Put other secret settings in the same Secret too (NEXAITRACE_LICENCE_KEY, NEXAITRACE_ADMIN_PASSWORD,
+# NEXAITRACE_OIDC_CLIENT_SECRET, NEXAITRACE_ENCRYPTION_KEY, NEXAITRACE_FIRST_PROJECT_KEY). Every key in it becomes an
+# environment variable.
+
+image:
+  repository: ghcr.io/nexaitrace/nexaitrace
+  tag: ""            # blank: the chart's appVersion
+  pullPolicy: IfNotPresent
+
+imagePullSecrets: []
+
+# Name of the Secret described above (required)
+existingSecret: nexaitrace
+
+# Plain (not secret) settings, as environment variables. See install/env.example on nexaitrace.com.
+env:
+  NEXAITRACE_AUTH_MODE: local
+  NEXAITRACE_RETENTION_DAYS: "30"
+  # NEXAITRACE_PUBLIC_URL: https://nexaitrace.example.com
+  # NEXAITRACE_ADMIN_EMAIL: you@example.com
+  # NEXAITRACE_FIRST_PROJECT: support-bot   # created once, with NEXAITRACE_FIRST_PROJECT_KEY from the Secret
+
+# One copy: alerts, roll-ups and retention run in the background inside the app.
+replicaCount: 1
+
+service:
+  type: ClusterIP
+  port: 80
+
+ingress:
+  enabled: false
+  className: ""
+  annotations: {}
+  host: nexaitrace.example.com
+  tls: []
+  #  - secretName: nexaitrace-tls
+  #    hosts: [nexaitrace.example.com]
+
+resources:
+  requests:
+    cpu: 250m
+    memory: 512Mi
+  limits:
+    memory: 1Gi
+
+podSecurityContext:
+  runAsNonRoot: true
+  runAsUser: 10001
+  runAsGroup: 10001
+  fsGroup: 10001
+  seccompProfile:
+    type: RuntimeDefault
+
+securityContext:
+  allowPrivilegeEscalation: false
+  capabilities:
+    drop: [ALL]
+
+podAnnotations: {}
+nodeSelector: {}
+tolerations: []
+affinity: {}

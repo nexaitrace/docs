@@ -1,0 +1,13 @@
+NexAITrace is starting ({{ .Values.image.repository }}:{{ .Values.image.tag | default .Chart.AppVersion }}).
+
+{{- if .Values.ingress.enabled }}
+Open https://{{ .Values.ingress.host }}
+{{- else }}
+Open it locally:
+  kubectl port-forward svc/{{ include "nexaitrace.fullname" . }} 8000:{{ .Values.service.port }}
+  then http://localhost:8000
+{{- end }}
+
+First admin: set NEXAITRACE_ADMIN_EMAIL (env) and NEXAITRACE_ADMIN_PASSWORD (in the Secret), or read the one-time
+setup code from the log:
+  kubectl logs deploy/{{ include "nexaitrace.fullname" . }} | grep -i "setup code"

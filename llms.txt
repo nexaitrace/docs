@@ -1,0 +1,69 @@
+# NexAITrace
+
+> Self-hosted monitoring for AI agents and LLM apps, built on OpenTelemetry. Shows every run step by step (model calls,
+> tool calls, errors, tokens, cost), flags silent failures (cut-off answers, loops, answers after a tool failed),
+> groups failures into issues and sends alerts. Runs as one container plus PostgreSQL in the customer's own cloud;
+> nothing is sent to the vendor. Made by NexSevai Technologies, Tamil Nadu, India. In beta (version 0.2).
+
+Key facts:
+- Deployment: self-hosted only. Docker image ghcr.io/nexaitrace/nexaitrace (amd64, arm64) plus PostgreSQL 14+.
+  Terraform templates for Azure Container Apps, Google Cloud Run and AWS ECS Fargate.
+- Data in: OpenTelemetry over OTLP/HTTP (GenAI conventions, OpenInference, OpenLLMetry); an LLM gateway (change the
+  model client's base URL; budgets per project, agent or user can stop calls); an MCP proxy for tool calls.
+- Privacy: prompts and answers removed on arrival by default; when kept, emails, phone numbers, Aadhaar, PAN, card
+  numbers and secrets are masked before storage. No telemetry; licence keys checked offline.
+- Alerts: email, Slack, Microsoft Teams. Plain-word questions ("Ask NexAITrace") with the customer's own AI model.
+- Editions: Community free (1 project, 3 people, 14 days); Enterprise Rs 2,999 a year per company for everything
+  (any number of installations; unlimited projects, people and retention; support), free for the first 30 days.
+  No per-seat or usage fees. Proprietary, not open source.
+- Checked frameworks: LangChain/LangGraph, OpenAI SDK and Agents SDK, Azure OpenAI, Anthropic SDK, LlamaIndex,
+  CrewAI, Pydantic AI, Semantic Kernel (Python, .NET), AutoGen, Vercel AI SDK.
+- Category: AI agent observability / LLM monitoring (alongside Langfuse, LangSmith, Arize Phoenix). It is not an agent
+  builder, a model provider, a chatbot platform or a hosted service.
+- For: teams running AI agents in production; companies that can't send agent data to an outside service
+  (healthcare, finance, insurance); Indian companies needing Aadhaar/PAN masking; agencies building agents for clients.
+
+## Start
+- [Home](https://nexaitrace.com/): what it does, with screens
+- [Free trial](https://app.nexaitrace.com/signin): live demo and a 30-day Enterprise trial key
+- [Quick start](https://nexaitrace.com/docs/quick-start): running in about ten minutes with Docker
+- [Install with an AI coding agent](https://nexaitrace.com/install/AGENTS.md): step-by-step instructions for a coding
+  agent to install NexAITrace with Docker and connect the user's app
+- [Free tools](https://nexaitrace.com/tools/): a tool schema converter (OpenAI, Anthropic, Gemini, MCP) and an agent
+  trace checker that flags silent failures in OpenTelemetry traces; both run in the browser
+- [Free AI Agent Health Check](https://nexaitrace.com/health-check): a week of NexAITrace on one agent in your
+  cloud, set up with you, ending in a report on silent failures, speed, cost and personal data
+- [Security overview](https://nexaitrace.com/security): where it runs, what is stored, masking, access, audit, supply
+  chain (also as a PDF)
+- [Pricing](https://nexaitrace.com/pricing): Community free; Enterprise Rs 2,999 a year per company, free for 30 days
+- [About](https://nexaitrace.com/about): what it is and isn't, who it is for, the company behind it
+- [DPDP Act](https://nexaitrace.com/dpdp): how NexAITrace keeps monitoring data in India and in your cloud, collects
+  less personal data and deletes on schedule (not legal advice)
+- [FAQ](https://nexaitrace.com/faq)
+- [Compare](https://nexaitrace.com/compare): NexAITrace vs Langfuse, LangSmith and Arize Phoenix
+- [Examples](https://github.com/nexaitrace/examples): runnable agents per framework (no model API key needed)
+
+## Guides
+- [Monitor LangChain and LangGraph agents with OpenTelemetry](https://nexaitrace.com/guides/langgraph): Trace LangChain and LangGraph agents step by step: model calls, tool calls, failures, tokens and cost, self-hosted in your own cloud with NexAITrace.
+- [Monitor OpenAI Agents SDK agents in your own cloud](https://nexaitrace.com/guides/openai-agents-sdk): Send OpenAI Agents SDK traces to a self-hosted NexAITrace instead of OpenAI's dashboard: runs, tools, handoffs, errors, tokens and cost.
+- [Monitor CrewAI agents with OpenTelemetry, self-hosted](https://nexaitrace.com/guides/crewai): See every CrewAI crew run step by step in NexAITrace: agents, model calls, tools, failures, tokens and cost, with CrewAI's own telemetry switched off.
+- [Monitor Azure OpenAI apps and agents, self-hosted](https://nexaitrace.com/guides/azure-openai): Record every Azure OpenAI call with tokens, cost and errors: change one base URL, or use OpenTelemetry. NexAITrace runs in your own Azure subscription.
+- [Monitor Semantic Kernel agents (Python and .NET)](https://nexaitrace.com/guides/semantic-kernel): Turn on Semantic Kernel's built-in GenAI telemetry and see agents, model calls, functions, failures, tokens and cost in a self-hosted NexAITrace.
+- [Monitor Claude agents built with the Anthropic SDK](https://nexaitrace.com/guides/anthropic-claude): Trace Claude model calls and your agent's tools with OpenTelemetry or one base URL, self-hosted with NexAITrace: tokens, cost, errors and silent failures.
+- [Monitor Pydantic AI agents without a Logfire account](https://nexaitrace.com/guides/pydantic-ai): Pydantic AI's built-in OpenTelemetry works with any backend. Send it to a self-hosted NexAITrace: runs, tools, failures, tokens and cost.
+- [Monitor LlamaIndex agents with OpenTelemetry](https://nexaitrace.com/guides/llamaindex): Trace LlamaIndex FunctionAgent workflows in NexAITrace: model calls, tools, failures, tokens and cost, plus the setting that makes token counts appear.
+- [Monitor Vercel AI SDK agents (Node) with OpenTelemetry](https://nexaitrace.com/guides/vercel-ai-sdk): Send Vercel AI SDK telemetry to a self-hosted NexAITrace: agent runs, model calls, tools, tool errors, tokens and cost.
+- [Monitor MCP tool calls without changing the agent or the server](https://nexaitrace.com/guides/mcp): Trace every MCP tool call (name, arguments, result, time, errors) as a step in your agent's run, for stdio and HTTP MCP servers. Self-hosted with NexAITrace.
+
+## Docs
+- [Frameworks](https://nexaitrace.com/docs/frameworks): what was checked per framework, and known gaps
+- [LLM gateway](https://nexaitrace.com/docs/gateway)
+- [MCP tools](https://nexaitrace.com/docs/mcp)
+- [Alerts](https://nexaitrace.com/docs/alerts)
+- [Privacy and data](https://nexaitrace.com/docs/privacy)
+- [Editions and licences](https://nexaitrace.com/docs/editions)
+- [Deploy](https://nexaitrace.com/docs/deploy)
+- [Benchmarks](https://nexaitrace.com/docs/benchmarks)
+
+## Contact
+- hello@nexsevai.com · WhatsApp +91 70106 03508
